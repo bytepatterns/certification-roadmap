@@ -1,0 +1,33 @@
+slug: security-compliance-and-identity-fundamentals
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam SC-900: Microsoft Security, Compliance, and Identity Fundamentals"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-03a2dfb6333b73a032f6d4726b92b754c1705cd7df6ed39edb5020b7019ec582
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course SC-900T00-A: Introduction to Microsoft Security, Compliance, and Identity"
+    url: https://learn.microsoft.com/en-us/training/courses/sc-900t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2025-06-27.
+  - title: Online Hosted Instructions | SC-900-Microsoft-Security-Compliance-and-Identity-Fundamentals
+    url: https://microsoftlearning.github.io/SC-900-Microsoft-Security-Compliance-and-Identity-Fundamentals/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: Microsoft SC-900 Study Cram
+    url: https://www.youtube.com/watch?v=79HpgR_TYlM
+    kind: video
+    by: Christopher Nett
+    cost: free
+    note: 1 hour 41 minute study cram published 2026-07-14.
+  - title: SC-900 Microsoft Security, Compliance, and Identity Fundamentals Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/sc-900-microsoft-security-compliance-and-identity-fundamentals-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for SC-900 from Tutorials Dojo; the course page lists its practice exams.

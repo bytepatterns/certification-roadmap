@@ -1,0 +1,21 @@
+slug: cybersecurity-architect-expert
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam SC-100: Microsoft Cybersecurity Architect"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5aaddaeb8308eacc2c95ee8fe2abf7df504571a6568b56151b2aae7c89285485
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course SC-100T00-A: Microsoft Cybersecurity Architect"
+    url: https://learn.microsoft.com/en-us/training/courses/sc-100t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-07-06.
+  - title: SC-100-Microsoft-Cybersecurity-Architect
+    url: https://microsoftlearning.github.io/SC-100-Microsoft-Cybersecurity-Architect/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Case studies published by Microsoft for the SC-100 course, with a content directory by topic.

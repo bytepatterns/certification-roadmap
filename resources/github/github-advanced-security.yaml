@@ -1,0 +1,39 @@
+slug: github-advanced-security
+checkedAt: 2026-11-29
+resources:
+  - title: "GitHub Advanced Security - Certifications"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Official certification page for exam GH-500 with skills measured, exam details and scheduling."
+  - title: "Study guide for Exam GH-500: GitHub Advanced Security"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Lists the skills measured with percentage ranges per domain and links to training and documentation."
+  - title: "Practice Assessment for Exam GH-500"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/practice/assessment?assessment-type=practice&assessmentId=590484996&practice-assessment-type=certification"
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: "Free practice assessment linked from the certification page; shows question style, wording and difficulty."
+  - title: "GitHub Advanced Security Part 1 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-advanced-security/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Learning path named in the GH-500 study guide; Part 2 is a separate path."
+  - title: "GitHub Advanced Security Part 2 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-advanced-security-2/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Second of the two learning paths named in the GH-500 study guide."
+  - title: "GitHub Advanced Security (GH-500) Practice Test"
+    url: https://ghcertified.com/en/practice-tests/advanced_security
+    kind: practice-exams
+    by: ghcertified (community)
+    cost: free
+    note: "117 community-written questions, open source; the project states it does not accept questions copied from the real exams."

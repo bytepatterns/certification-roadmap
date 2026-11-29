@@ -1,0 +1,39 @@
+slug: mlops-engineer-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AI-300: Operationalizing Machine Learning and Generative AI Solutions"
+    url: https://aiskillsnavigator.microsoft.com/credentials/cert-6e7fcf9954d1620318e5d199346ace3b7bd84edc8be79e735bcdc09ada8437bf
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AI-300T00-A: Operationalize machine learning and generative AI solutions"
+    url: https://learn.microsoft.com/en-us/training/courses/ai-300t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-06-22.
+  - title: Online Hosted Instructions | mslearn-mlops
+    url: https://microsoftlearning.github.io/mslearn-mlops/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted Microsoft hands-on MLOps challenges with Azure Machine Learning; an Azure subscription is needed.
+  - title: GenAI Operations Exercises | mslearn-genaiops
+    url: https://microsoftlearning.github.io/mslearn-genaiops/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted Microsoft exercises on prompt management, evaluation and monitoring of GenAI apps in Microsoft Foundry; an Azure subscription is needed.
+  - title: Microsoft AI-300 Study Cram
+    url: https://www.youtube.com/watch?v=ktSJR9AQiI8
+    kind: video
+    by: Christopher Nett
+    cost: free
+    note: 5 hour 23 minute study cram published 2026-11-02.
+  - title: AI-300 Machine Learning Operations MLOps Engineer Associate Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/ai-300-machine-learning-operations-mlops-engineer-associate-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AI-300 from Tutorials Dojo; the course page lists its practice exams.

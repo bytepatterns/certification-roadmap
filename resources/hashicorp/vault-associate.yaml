@@ -1,0 +1,39 @@
+slug: vault-associate
+checkedAt: 2026-11-29
+resources:
+  - title: Vault Associate Certification
+    url: https://developer.hashicorp.com/certifications/vault-associate
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Official certification page for the Vault Associate (003) exam with exam details and registration."
+  - title: Exam content list - Vault Associate (003)
+    url: https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-review-003
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Exam objectives for the nine domains of the 003 exam with links to tutorials and documentation."
+  - title: Learning path - Vault Associate (003)
+    url: https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-study-003
+    kind: official-learning
+    by: HashiCorp
+    cost: free
+    note: "Study guide covering the exam objectives with tutorial and documentation links for each topic."
+  - title: Sample questions - Vault Associate (003)
+    url: https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-questions-003
+    kind: official-practice
+    by: HashiCorp
+    cost: free
+    note: "14 example questions (true/false, multiple choice, multiple answer) with answers and sources; not a full practice exam."
+  - title: Vault Sandbox
+    url: https://developer.hashicorp.com/vault/sandbox
+    kind: official-learning
+    by: HashiCorp
+    cost: free
+    note: "Browser-based Vault environment for hands-on practice."
+  - title: Exam Prep for Vault Associate (003)
+    url: https://www.pluralsight.com/courses/exam-prep-vault-associate-003
+    kind: video
+    by: Pluralsight (Ned Bellavance)
+    cost: paid
+    note: "22-minute exam-prep course, last updated March 2026; needs a Pluralsight subscription, free trial offered."

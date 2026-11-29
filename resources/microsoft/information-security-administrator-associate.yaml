@@ -1,0 +1,27 @@
+slug: information-security-administrator-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam SC-401: Microsoft Certified: Information Security Administrator Associate"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5a9fc78ea4cf574e87dbb7828641a7e110025d44f77f53db412d726ae926a7a1
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course SC-401T00-A: Protect sensitive information with Microsoft Purview in the AI era"
+    url: https://learn.microsoft.com/en-us/training/courses/sc-401t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-07-06.
+  - title: "Prepare for Microsoft Certification Exam SC-401: Administering Information Security in Microsoft 365"
+    url: https://www.youtube.com/watch?v=s196h3zHU6E
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: Live-streamed exam prep session by Microsoft Learn, 52 minutes, linked from the certification page.
+  - title: Online Hosted Instructions | SC-401T00-Information-Security-Administrator
+    url: https://microsoftlearning.github.io/SC-401T00-Information-Security-Administrator/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.

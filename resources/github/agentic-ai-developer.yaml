@@ -1,0 +1,45 @@
+slug: agentic-ai-developer
+checkedAt: 2026-11-29
+resources:
+  - title: "GitHub Certified: Agentic AI Developer - Certifications"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Official certification page for exam GH-600 with skills measured, exam details and scheduling."
+  - title: "Study guide for Exam GH-600: Developing in Agentic AI Systems"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Lists the skills measured with percentage ranges per domain and links to training and documentation."
+  - title: "Foundations of Agentic AI in GitHub"
+    url: https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Module named in the GH-600 study guide as training for this exam."
+  - title: "Designing Agent Architecture and SDLC Integration"
+    url: https://learn.microsoft.com/en-us/training/modules/design-agent-architecture-integration/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Module named in the GH-600 study guide as training for this exam."
+  - title: "Tooling, MCP, and Agent Execution Environments"
+    url: https://learn.microsoft.com/en-us/training/modules/agent-tooling-mcp-execution-environments/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Module named in the GH-600 study guide as training for this exam."
+  - title: "GitHub Agentic AI Developer (GH-600) Practice Test"
+    url: https://ghcertified.com/en/practice-tests/agentic
+    kind: practice-exams
+    by: ghcertified (community)
+    cost: free
+    note: "16 community-written questions, open source; the project states it does not accept questions copied from the real exams."
+  - title: "GH-600 — GitHub Agentic AI Developer Study Guide"
+    url: https://github.com/serkutYILDIRIM/gh-600-agentic-ai-developer-guide
+    kind: notes
+    by: Serkut Yıldırım (community)
+    cost: free
+    note: "Markdown study guide with domain notes, flashcards and labs; MIT licence, 6 stars, last pushed 2026-08-15."

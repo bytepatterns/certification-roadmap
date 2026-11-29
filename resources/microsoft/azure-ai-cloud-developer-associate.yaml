@@ -1,0 +1,39 @@
+slug: azure-ai-cloud-developer-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AI-200: Azure AI Cloud Developer Associate"
+    url: https://aiskillsnavigator.microsoft.com/credentials/cert-c8bca807654f6efc31cadb95ede6b0729abd1efb29cbb608f768b4de78edf92b
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AI-200T00-A: Develop AI cloud solutions on Azure"
+    url: https://learn.microsoft.com/en-us/training/courses/ai-200t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-07-06.
+  - title: Exercises for Azure developers | Develop AI Cloud Solutions on Microsoft Azure
+    url: https://microsoftlearning.github.io/mslearn-azure-ai/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted Microsoft exercises for the Develop AI Cloud Solutions on Microsoft Azure course; needs an Azure subscription.
+  - title: "Preparing for Exam AI-200: Develop containerized solutions on Azure (1 of 4)"
+    url: https://www.youtube.com/watch?v=XHOBLJQZBCU
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First video of a four-part Microsoft Learn exam prep series, linked from the certification page.
+  - title: AI-200 Study Guide and Practice Questions · AI-200 Learn
+    url: https://azure.sura.work
+    kind: notes
+    by: Suralmk (GitHub)
+    cost: free
+    note: Open-source study site with notes and practice questions mapped to the October 2026 skills outline; repository pushed 2026-10-26.
+  - title: AI-200 Azure AI Cloud Developer Associate Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/ai-200-azure-ai-cloud-developer-associate-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AI-200 from Tutorials Dojo; the course page lists its practice exams.

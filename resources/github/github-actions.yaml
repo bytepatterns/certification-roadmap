@@ -1,0 +1,33 @@
+slug: github-actions
+checkedAt: 2026-11-29
+resources:
+  - title: "GitHub Actions - Certifications"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/github-actions/
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Official certification page for exam GH-200 with skills measured, exam details and scheduling."
+  - title: "Study guide for Exam GH-200: GitHub Actions"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Lists the skills measured with percentage ranges per domain and links to training and documentation."
+  - title: "Practice Assessment for Exam GH-200"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/practice/assessment?assessment-type=practice&assessmentId=1001&practice-assessment-type=certification"
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: "Free practice assessment linked from the certification page; shows question style, wording and difficulty."
+  - title: "Automate your workflow with GitHub Actions Part 1 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-actions/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Learning path named in the GH-200 study guide as the self-paced training for this exam."
+  - title: "GitHub Actions (GH-200) Practice Test"
+    url: https://ghcertified.com/en/practice-tests/actions
+    kind: practice-exams
+    by: ghcertified (community)
+    cost: free
+    note: "184 community-written questions, open source; the project states it does not accept questions copied from the real exams."

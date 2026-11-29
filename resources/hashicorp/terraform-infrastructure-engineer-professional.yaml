@@ -1,0 +1,33 @@
+slug: terraform-infrastructure-engineer-professional
+checkedAt: 2026-11-29
+resources:
+  - title: Terraform Infrastructure Engineer Professional
+    url: https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Official certification page: 90-minute online proctored exam, English only, recommends the Terraform Associate first."
+  - title: Exam Content List - Terraform Infrastructure Engineer Professional
+    url: https://developer.hashicorp.com/terraform/tutorials/certification-infra-professional/cert-pro-review
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Exam objectives for the seven domains of the Professional (002) exam with linked tutorials and documentation."
+  - title: Learning Path - Terraform Infrastructure Engineer Professional
+    url: https://developer.hashicorp.com/terraform/tutorials/certification-infra-professional/cert-pro-study
+    kind: official-learning
+    by: HashiCorp
+    cost: free
+    note: "Study guide of Terraform documentation and tutorials organised by topic for the Professional exam."
+  - title: Sample Questions - Terraform Infrastructure Engineer Professional
+    url: https://developer.hashicorp.com/terraform/tutorials/certification-infra-professional/cert-pro-questions
+    kind: official-practice
+    by: HashiCorp
+    cost: free
+    note: "Five example questions (four multiple choice, one multiple answer) showing the exam format; not a full practice exam."
+  - title: awesome-tf
+    url: https://github.com/shuaibiyy/awesome-tf
+    kind: list
+    by: shuaibiyy (community)
+    cost: free
+    note: "Curated list of Terraform and OpenTofu resources; 6,690 stars, last pushed 2026-11-24; not specific to the exam."

@@ -1,0 +1,13 @@
+# Maintained community lists we point to instead of duplicating.
+aws:
+  - title: Awesome AWS Certifications
+    url: https://github.com/ptcodes/awesome-aws-certifications
+cncf:
+  - title: Awesome Kubestronaut
+    url: https://github.com/yetmike/awesome-kubestronaut
+google:
+  - title: Awesome GCP Certifications
+    url: https://github.com/sathishvj/awesome-gcp-certifications
+databricks:
+  - title: Awesome Databricks
+    url: https://github.com/jrlasak/awesome-databricks

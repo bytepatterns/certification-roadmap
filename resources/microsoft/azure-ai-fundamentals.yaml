@@ -1,0 +1,45 @@
+slug: azure-ai-fundamentals
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AI-901: Microsoft Azure AI Fundamentals"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-83587e0a0754cfee561ade3e27d9fa1cdaf15ae03be52d2413b2b858d1b4eda4
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AI-901T00-A: Introduction to AI in Azure"
+    url: https://learn.microsoft.com/en-us/training/courses/ai-901t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-06-17.
+  - title: Microsoft Azure AI Fundamentals (AI-901) Certification Course
+    url: https://www.youtube.com/watch?v=rCx4SCd4N-s
+    kind: video
+    by: freeCodeCamp.org
+    cost: free
+    note: 4 hour 43 minute course published 2026-11-24.
+  - title: AI-901 Microsoft Azure AI Fundamentals Study Cram
+    url: https://www.youtube.com/watch?v=a-yuXz_uV30
+    kind: video
+    by: John Savill's Technical Training
+    cost: free
+    note: 1 hour 7 minute study cram published 2026-05-17.
+  - title: AI-901 Azure AI Fundamentals Study Guide
+    url: https://tutorialsdojo.com/ai-901-azure-ai-fundamentals-study-guide/
+    kind: notes
+    by: Tutorials Dojo
+    cost: free
+    note: Free written study guide covering the exam domains; page last modified 2026-06-18.
+  - title: "AI-901: Azure AI Fundamentals | Azure Cert Prep"
+    url: https://azurecertprep.github.io/docs/ai-901/overview
+    kind: community
+    by: Azure Cert Prep (community)
+    cost: free
+    note: Hands-on Azure challenges mapped to the AI-901 study guide as of May 2026; not affiliated with Microsoft.
+  - title: AI-901 Azure AI Fundamentals Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/ai-901-azure-ai-fundamentals-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AI-901 from Tutorials Dojo; the course page lists its practice exams.

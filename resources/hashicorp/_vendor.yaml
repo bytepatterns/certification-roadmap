@@ -1,0 +1,14 @@
+checkedAt: 2026-11-29
+resources:
+  - title: Certifications | HashiCorp Developer
+    url: https://developer.hashicorp.com/certifications
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Overview of the HashiCorp certification programme and registration entry point."
+  - title: Tutorial Library
+    url: https://developer.hashicorp.com/tutorials/library
+    kind: official-learning
+    by: HashiCorp
+    cost: free
+    note: "HashiCorp's free tutorial library across Terraform, Vault and other products."

@@ -1,0 +1,33 @@
+slug: identity-and-access-administrator-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam SC-300: Microsoft Identity and Access Administrator"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9170bd1835d0135db1ac9c66c30647089047f26f041be093e111963322607699
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course SC-300T00-A: Microsoft Identity and Access Administrator"
+    url: https://learn.microsoft.com/en-us/training/courses/sc-300t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-06-12.
+  - title: "Preparing for Exam SC-300:  Implement and manage user identities (1 of 4)"
+    url: https://www.youtube.com/watch?v=Dr46_Kv6bwQ
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First video of a four-part Microsoft Learn exam prep series, linked from the certification page.
+  - title: Online Hosted Instructions | SC-300-Identity-and-Access-Administrator
+    url: https://microsoftlearning.github.io/SC-300-Identity-and-Access-Administrator/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: SC-300 Microsoft Identity and Access Administrator Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/sc-300-microsoft-identity-and-access-administrator-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for SC-300 from Tutorials Dojo; the course page lists its practice exams.

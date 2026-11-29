@@ -1,0 +1,27 @@
+slug: azure-network-engineer-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AZ-700: Designing and Implementing Microsoft Azure Networking Solutions"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-26ecd23f44f8edc045f8b0b417864c78af2a612b19308924345e51849afe122a
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AZ-700T00-A: Design and Implement Microsoft Azure Network Solutions"
+    url: https://learn.microsoft.com/en-us/training/courses/az-700t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2025-08-06.
+  - title: Online Hosted Instructions | AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions
+    url: https://microsoftlearning.github.io/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: Preparing for AZ-700 - Design and implement core networking infrastructure (1 of 5)
+    url: https://www.youtube.com/watch?v=-fPjHZjbaKY
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First video of a five-part Microsoft Learn exam prep series, linked from the certification page.

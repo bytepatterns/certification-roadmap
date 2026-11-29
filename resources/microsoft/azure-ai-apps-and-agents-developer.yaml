@@ -1,0 +1,45 @@
+slug: azure-ai-apps-and-agents-developer
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AI-103: Microsoft Certified: Azure AI Apps and Agents Developer Associate"
+    url: https://aiskillsnavigator.microsoft.com/credentials/cert-3fb198f57997226a824aa5f52a1a22af9a4597941b2288ed39371c7a9e6bd7c9
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AI-103T00-A: Develop AI apps and agents on Azure"
+    url: https://learn.microsoft.com/en-us/training/courses/ai-103t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-04-17.
+  - title: "Prepare for Microsoft Certification Exam AI-103: Developing AI Apps and Agents on Azure"
+    url: https://www.youtube.com/watch?v=BEUoruZBHgc
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: Live-streamed exam prep session by Microsoft Learn, linked from the certification page.
+  - title: AI-103 Develop AI Apps and Agents on Azure Study Cram
+    url: https://www.youtube.com/watch?v=WK2BvjOYTCQ
+    kind: video
+    by: John Savill's Technical Training
+    cost: free
+    note: 1 hour 57 minute study cram published 2026-08-17.
+  - title: AI-103 Azure AI App and Agent Developer Associate Study Guide
+    url: https://tutorialsdojo.com/ai-103-azure-ai-app-and-agent-developer-associate-study-guide/
+    kind: notes
+    by: Tutorials Dojo
+    cost: free
+    note: Free written study guide covering the exam domains; page last modified 2026-06-24.
+  - title: "GitHub - pratip-bagchi/ai-103-study-guide: AI 103 Study Guide"
+    url: https://github.com/pratip-bagchi/ai-103-study-guide
+    kind: notes
+    by: pratip-bagchi (GitHub)
+    cost: free
+    note: Community study guide in five chapters, one per exam domain; repository last pushed 2026-10-26.
+  - title: AI-103 Azure AI App and Agent Developer Associate Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/ai-103-azure-ai-app-and-agent-developer-associate-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AI-103 from Tutorials Dojo; the course page lists its practice exams.

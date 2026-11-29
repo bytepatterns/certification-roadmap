@@ -1,0 +1,39 @@
+slug: security-operations-analyst-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam SC-200: Microsoft Security Operations Analyst"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7e91d9f7f202163853f15bc13c1d15ecf71e36738c2bf0b0938e9979ce304678
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course SC-200T00-A: Defend against cyberthreats with Microsoft's security operations platform"
+    url: https://learn.microsoft.com/en-us/training/courses/sc-200t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-07-06.
+  - title: "Preparing for SC-200: Manage a security operations environment (Part 1 of 4)"
+    url: https://www.youtube.com/watch?v=WG4QR_CkzQg
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First video of a four-part Microsoft Learn exam prep series, linked from the certification page.
+  - title: Online Hosted Instructions | SC-200T00A-Microsoft-Security-Operations-Analyst
+    url: https://microsoftlearning.github.io/SC-200T00A-Microsoft-Security-Operations-Analyst/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: Microsoft SC-200 Study Cram
+    url: https://www.youtube.com/watch?v=HSa6Ofu8-h8
+    kind: video
+    by: Christopher Nett
+    cost: free
+    note: 4 hour 12 minute study cram published 2026-08-26.
+  - title: SC-200 Microsoft Security Operations Analyst Associate Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/sc-200-microsoft-security-operations-analyst-associate-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for SC-200 from Tutorials Dojo; the course page lists its practice exams.

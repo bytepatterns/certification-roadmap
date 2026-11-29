@@ -1,0 +1,27 @@
+slug: azure-fundamentals
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AZ-900: Microsoft Azure Fundamentals"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b63ed7aafdc4b4b208aa02e956faaef1e70c50f656b8244a45c9f33e2a6104c0
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AZ-900T00-A: Introduction to Cloud Infrastructure"
+    url: https://learn.microsoft.com/en-us/training/courses/az-900t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2025-10-28.
+  - title: Exercise Instructions | AZ-900-Microsoft-Azure-Fundamentals
+    url: https://microsoftlearning.github.io/AZ-900-Microsoft-Azure-Fundamentals/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted exercise instructions published by Microsoft for the AZ-900 course; an Azure subscription is needed.
+  - title: AZ-900 Microsoft Azure Fundamentals Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/az-900-microsoft-azure-fundamentals-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AZ-900 from Tutorials Dojo; the course page lists its practice exams.

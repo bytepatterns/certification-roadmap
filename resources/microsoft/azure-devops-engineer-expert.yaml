@@ -1,0 +1,33 @@
+slug: azure-devops-engineer-expert
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AZ-400: Designing and Implementing Microsoft DevOps Solutions"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-e42a56bc58805f6b63308f96b14b14fbb72a57fa5b482f8395cd272b368c20d8
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AZ-400T00-A: Design and Implement Microsoft DevOps solutions"
+    url: https://learn.microsoft.com/en-us/training/courses/az-400t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2025-11-14.
+  - title: Intro to DevOps | AZ-400 | Episode 1
+    url: https://www.youtube.com/watch?v=5yWBWf45j_w
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First episode of the Microsoft Learn video series for the AZ-400 course.
+  - title: "Microsoft Certified: DevOps Engineer Expert Full Course | Complete AZ-400 Exam Prep | Simplilearn"
+    url: https://www.youtube.com/watch?v=_BfD4bWOFcQ
+    kind: video
+    by: Simplilearn
+    cost: free
+    note: 6 hour 22 minute recorded live stream published 2026-10-08.
+  - title: AZ-400 Microsoft Azure DevOps Engineer Expert Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/az-400-microsoft-azure-devops-engineer-expert-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AZ-400 from Tutorials Dojo; the course page lists its practice exams.

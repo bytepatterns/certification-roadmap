@@ -1,0 +1,39 @@
+slug: github-copilot
+checkedAt: 2026-11-29
+resources:
+  - title: "GitHub Copilot - Certifications"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Official certification page for exam GH-300 with skills measured, exam details and scheduling."
+  - title: "Study guide for Exam GH-300: GitHub Copilot"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Lists the skills measured with percentage ranges per domain and links to training and documentation."
+  - title: "Practice Assessment for Exam GH-300"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/practice/assessment?assessment-type=practice&assessmentId=218035372&practice-assessment-type=certification"
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: "Free practice assessment linked from the certification page; shows question style, wording and difficulty."
+  - title: "GitHub Copilot Fundamentals Part 1 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/copilot/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Learning path named in the GH-300 study guide; Part 2 is a separate path."
+  - title: "GitHub Copilot Fundamentals Part 2 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/gh-copilot-2/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Second of the two learning paths named in the GH-300 study guide."
+  - title: "GitHub Copilot (GH-300) Practice Test"
+    url: https://ghcertified.com/en/practice-tests/copilot
+    kind: practice-exams
+    by: ghcertified (community)
+    cost: free
+    note: "38 community-written questions, open source; the project states it does not accept questions copied from the real exams."

@@ -1,0 +1,51 @@
+slug: terraform-associate
+checkedAt: 2026-11-29
+resources:
+  - title: Terraform Associate Certification
+    url: https://developer.hashicorp.com/certifications/terraform-associate
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Official certification page for the Terraform Associate (004) exam with exam details and registration."
+  - title: Exam Content List - Terraform Associate 004
+    url: https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004
+    kind: official-info
+    by: HashiCorp
+    cost: free
+    note: "Exam objectives table mapping each of the eight domains to tutorials and documentation."
+  - title: Learning Path - Terraform Associate 004
+    url: https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-study-004
+    kind: official-learning
+    by: HashiCorp
+    cost: free
+    note: "Study path ordered from simpler to more complex topics; the exam targets Terraform 1.12 including HCP Terraform."
+  - title: Sample Questions - Terraform Associate 004
+    url: https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-questions-004
+    kind: official-practice
+    by: HashiCorp
+    cost: free
+    note: "Five example questions (true/false, multiple choice, multiple answer) showing the exam format; not a full practice exam."
+  - title: Terraform Sandbox
+    url: https://developer.hashicorp.com/terraform/sandbox
+    kind: official-learning
+    by: HashiCorp
+    cost: free
+    note: "Browser-based Terraform environment linked from the exam content list for hands-on practice."
+  - title: HashiCorp Terraform Associate (004)
+    url: https://www.pluralsight.com/paths/hashicorp-terraform-associate-004
+    kind: video
+    by: Pluralsight (Ned Bellavance)
+    cost: paid
+    note: "Six video courses, about 7 hours, dated March to June 2026; needs a Pluralsight subscription, free trial offered."
+  - title: reubenjds/Terraform-Associate-Notes
+    url: https://github.com/reubenjds/Terraform-Associate-Notes
+    kind: notes
+    by: reubenjds (community)
+    cost: free
+    note: "Notes for the 004 exam based on the official study guide; 172 stars, last pushed 2026-01-10."
+  - title: awesome-tf
+    url: https://github.com/shuaibiyy/awesome-tf
+    kind: list
+    by: shuaibiyy (community)
+    cost: free
+    note: "Curated list of Terraform and OpenTofu resources; 6,690 stars, last pushed 2026-11-24; not specific to the exam."

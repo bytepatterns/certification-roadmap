@@ -1,0 +1,38 @@
+checkedAt: 2026-11-29
+resources:
+  - title: Partner Certifications
+    url: https://anthropic-partners.skilljar.com/page/partner-certifications
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Overview of the Claude certification programme with prices, exam guides and prep courses for each exam."
+  - title: FAQ - Certifications
+    url: https://anthropic-partners.skilljar.com/page/faq-certifications
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Registration, retakes, scoring and prep answers; says the earlier practice exam was retired and exam guides hold sample questions."
+  - title: Policies - Certifications
+    url: https://anthropic-partners.skilljar.com/page/policies-certifications
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Terms for all Claude certification exams: registration, rescheduling, retakes, validity, proctoring and appeals."
+  - title: Who can take a Claude certification exam
+    url: https://anthropic-partners.skilljar.com/page/certification-eligibility
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Exams are open to people at Claude Partner Network organizations; others cannot register."
+  - title: Computer and Network Setup
+    url: https://anthropic-partners.skilljar.com/page/computer-and-network-setup
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Steps to prepare for the Pearson OnVUE online proctored exam, including the system test and required domains."
+  - title: Anthropic Courses
+    url: https://anthropic.skilljar.com/
+    kind: official-learning
+    by: Anthropic Academy
+    cost: free
+    note: "Public Anthropic Academy catalogue of Claude, Claude Code and API courses."

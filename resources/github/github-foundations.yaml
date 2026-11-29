@@ -1,0 +1,39 @@
+slug: github-foundations
+checkedAt: 2026-11-29
+resources:
+  - title: "GitHub Foundations - Certifications"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Official certification page for exam GH-900 with skills measured, exam details and scheduling."
+  - title: "Study guide for Exam GH-900: GitHub Foundations"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Lists the skills measured with percentage ranges per domain and links to training and documentation."
+  - title: "Practice Assessment for Exam GH-900"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/practice/assessment?assessment-type=practice&assessmentId=954809103&practice-assessment-type=certification"
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: "Free practice assessment linked from the certification page; shows question style, wording and difficulty."
+  - title: "GitHub Foundations Part 1 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-foundations/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Beginner learning path named in the GH-900 study guide; Part 2 is a separate path."
+  - title: "GitHub Foundations Part 2 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-foundations-2/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Second of the two learning paths named in the GH-900 study guide."
+  - title: "GitHub Foundations (GH-900) Practice Test"
+    url: https://ghcertified.com/en/practice-tests/foundations
+    kind: practice-exams
+    by: ghcertified (community)
+    cost: free
+    note: "150 community-written questions, open source; the project states it does not accept questions copied from the real exams."

@@ -1,0 +1,39 @@
+slug: claude-certified-developer-foundations
+checkedAt: 2026-11-29
+resources:
+  - title: Claude Certified Developer – Foundations Certification
+    url: https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: paid
+    note: "Official registration page for CCDV-F; exams are open to people at Claude Partner Network organizations."
+  - title: Claude Certified Developer – Foundations Exam Guide (updated Dec 7)
+    url: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf
+    kind: official-info
+    by: Anthropic
+    cost: free
+    note: "PDF exam guide with the eight domains and task statements; the FAQ says exam guides include sample questions."
+  - title: Claude Certified Developer - Foundations Prep Course
+    url: https://anthropic-partners.skilljar.com/path/claude-certified-developer-foundations
+    kind: official-learning
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Partner Academy learning path of five courses on building production applications, agents and workflows on Claude."
+  - title: Building with the Claude API
+    url: https://anthropic.skilljar.com/claude-with-the-anthropic-api
+    kind: official-learning
+    by: Anthropic Academy
+    cost: free
+    note: "Public Anthropic Academy course on working with Claude models through the API."
+  - title: vkorost/claude-certified-developer-guide
+    url: https://github.com/vkorost/claude-certified-developer-guide
+    kind: book
+    by: vkorost (community)
+    cost: free
+    note: "23-chapter guide of about 75,000 words covering all 25 skills in the eight domains; 87 stars, last pushed 2026-11-02."
+  - title: EnkrateiaLucca/claude-dev-cert-prep
+    url: https://github.com/EnkrateiaLucca/claude-dev-cert-prep
+    kind: notes
+    by: EnkrateiaLucca (community)
+    cost: free
+    note: "Slides, cheat sheet and 13 original practice questions from an O'Reilly live training; 5 stars, last pushed 2026-11-28."

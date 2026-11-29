@@ -1,0 +1,33 @@
+slug: power-bi-data-analyst-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam PL-300: Microsoft Power BI Data Analyst"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7ae676ea8b80d2b4eb3dded90f9ae3f956b1027e09eade134c38bba6dbf78235
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course PL-300T00-A: Design and manage analytics solutions using Power BI"
+    url: https://learn.microsoft.com/en-us/training/courses/pl-300t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2025-06-27.
+  - title: Preparing for PL-300 - Prepare the Data (Part 1 of 4)
+    url: https://www.youtube.com/watch?v=2aUGqX9iDFI
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First video of a four-part Microsoft Learn exam prep series, linked from the certification page.
+  - title: Online Hosted Instructions | PL-300-Microsoft-Power-BI-Data-Analyst
+    url: https://microsoftlearning.github.io/PL-300-Microsoft-Power-BI-Data-Analyst/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: Microsoft Power BI PL-300 Full Course | Master Data Analytics & Certification Skills
+    url: https://www.youtube.com/watch?v=Wqg9I0TAw_U
+    kind: video
+    by: Simplilearn
+    cost: free
+    note: 7 hour 13 minute recorded course published 2026-11-05.

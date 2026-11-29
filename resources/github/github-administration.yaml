@@ -1,0 +1,39 @@
+slug: github-administration
+checkedAt: 2026-11-29
+resources:
+  - title: "GitHub Administration - Certifications"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/github-administration/
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Official certification page for exam GH-100 with skills measured, exam details and scheduling."
+  - title: "Study guide for Exam GH-100: GitHub Enterprise Administrator"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Lists the skills measured with percentage ranges per domain and links to training and documentation."
+  - title: "Practice Assessment for Exam GH-100"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/practice/assessment?assessment-type=practice&assessmentId=1841205577&practice-assessment-type=certification"
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: "Free practice assessment linked from the certification page; shows question style, wording and difficulty."
+  - title: "GitHub fundamentals - Administration basics and product features Part 1 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-administration-products/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Learning path named in the GH-100 study guide; Part 2 is a separate path."
+  - title: "GitHub fundamentals - Administration basics and product features Part 2 of 2"
+    url: https://learn.microsoft.com/en-us/training/paths/github-admin-2/github-admin-2/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: "Second of the two learning paths named in the GH-100 study guide."
+  - title: "GitHub Administration (GH-100) Practice Test"
+    url: https://ghcertified.com/en/practice-tests/admin
+    kind: practice-exams
+    by: ghcertified (community)
+    cost: free
+    note: "97 community-written questions, open source; the project states it does not accept questions copied from the real exams."

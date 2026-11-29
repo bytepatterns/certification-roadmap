@@ -1,0 +1,3167 @@
+[
+  {
+    "slug": "ai-business-strategist",
+    "name": "AWS Certified AI Business Strategist",
+    "vendor": "aws",
+    "code": "AIB-C01",
+    "status": "beta",
+    "level": "business",
+    "durationMin": 130,
+    "passingScore": 700,
+    "feeUsd": 100,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "beta": {
+      "questions": 85,
+      "durationMin": 170,
+      "feeUsd": 50
+    },
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-ai-business-strategist/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html",
+    "checkedAt": "2026-10-10",
+    "suggestedAfter": [
+      "cloud-practitioner",
+      "ai-practitioner"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "AI Fundamentals and Literacy",
+        "weight": 24
+      },
+      {
+        "number": 2,
+        "name": "AI Strategy and Business Value Creation",
+        "weight": 28
+      },
+      {
+        "number": 3,
+        "name": "AI Governance and Responsible AI Leadership",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Business Readiness, Leadership, and AI Transformation",
+        "weight": 24
+      }
+    ]
+  },
+  {
+    "slug": "ai-practitioner",
+    "name": "AWS Certified AI Practitioner",
+    "vendor": "aws",
+    "code": "AIF-C01",
+    "status": "active",
+    "level": "foundational",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 90,
+    "passingScore": 700,
+    "feeUsd": 100,
+    "questionTypes": [
+      "single",
+      "multiple",
+      "ordering",
+      "matching"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+    "checkedAt": "2026-10-06",
+    "suggestedAfter": [
+      "cloud-practitioner"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Fundamentals of AI and ML",
+        "weight": 20
+      },
+      {
+        "number": 2,
+        "name": "Fundamentals of GenAI",
+        "weight": 24
+      },
+      {
+        "number": 3,
+        "name": "Applications of Foundation Models",
+        "weight": 28
+      },
+      {
+        "number": 4,
+        "name": "Guidelines for Responsible AI",
+        "weight": 14
+      },
+      {
+        "number": 5,
+        "name": "Security, Compliance, and Governance for AI Solutions",
+        "weight": 14
+      }
+    ]
+  },
+  {
+    "slug": "advanced-networking-specialty",
+    "name": "AWS Certified Advanced Networking - Specialty",
+    "vendor": "aws",
+    "code": "ANS-C01",
+    "status": "retiring",
+    "level": "specialty",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 170,
+    "passingScore": 750,
+    "feeUsd": 300,
+    "questionTypes": [
+      "multiple",
+      "matching"
+    ],
+    "lastDay": "2026-12-31",
+    "pageUrl": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/advanced-networking-specialty-01/advanced-networking-specialty-01.html",
+    "checkedAt": "2026-10-04",
+    "suggestedAfter": [
+      "solutions-architect-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Network Design",
+        "weight": 30
+      },
+      {
+        "number": 2,
+        "name": "Network Implementation",
+        "weight": 26
+      },
+      {
+        "number": 3,
+        "name": "Network Management and Operation",
+        "weight": 20
+      },
+      {
+        "number": 4,
+        "name": "Network Security, Compliance, and Governance",
+        "weight": 24
+      }
+    ]
+  },
+  {
+    "slug": "cloud-practitioner",
+    "name": "AWS Certified Cloud Practitioner",
+    "vendor": "aws",
+    "code": "CLF-C02",
+    "status": "active",
+    "level": "foundational",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 90,
+    "passingScore": 700,
+    "feeUsd": 100,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "checkedAt": "2026-10-04",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Cloud Concepts",
+        "weight": 24
+      },
+      {
+        "number": 2,
+        "name": "Security and Compliance",
+        "weight": 30
+      },
+      {
+        "number": 3,
+        "name": "Cloud Technology and Services",
+        "weight": 34
+      },
+      {
+        "number": 4,
+        "name": "Billing, Pricing, and Support",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "cloudops-engineer-associate",
+    "name": "AWS Certified CloudOps Engineer - Associate",
+    "vendor": "aws",
+    "code": "SOA-C03",
+    "status": "active",
+    "level": "associate",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 130,
+    "passingScore": 720,
+    "feeUsd": 150,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html",
+    "checkedAt": "2026-10-09",
+    "suggestedAfter": [
+      "solutions-architect-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Monitoring, Logging, Analysis, Remediation, and Performance Optimization",
+        "weight": 22
+      },
+      {
+        "number": 2,
+        "name": "Reliability and Business Continuity",
+        "weight": 22
+      },
+      {
+        "number": 3,
+        "name": "Deployment, Provisioning, and Automation",
+        "weight": 22
+      },
+      {
+        "number": 4,
+        "name": "Security and Compliance",
+        "weight": 16
+      },
+      {
+        "number": 5,
+        "name": "Networking and Content Delivery",
+        "weight": 18
+      }
+    ]
+  },
+  {
+    "slug": "data-engineer-associate",
+    "name": "AWS Certified Data Engineer - Associate",
+    "vendor": "aws",
+    "code": "DEA-C01",
+    "status": "active",
+    "level": "associate",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 130,
+    "passingScore": 720,
+    "feeUsd": 150,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-data-engineer-associate/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/data-engineer-associate-01/data-engineer-associate-01.html",
+    "checkedAt": "2026-10-10",
+    "suggestedAfter": [
+      "solutions-architect-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Data Ingestion and Transformation",
+        "weight": 34
+      },
+      {
+        "number": 2,
+        "name": "Data Store Management",
+        "weight": 26
+      },
+      {
+        "number": 3,
+        "name": "Data Operations and Support",
+        "weight": 22
+      },
+      {
+        "number": 4,
+        "name": "Data Security and Governance",
+        "weight": 18
+      }
+    ]
+  },
+  {
+    "slug": "devops-engineer-professional",
+    "name": "AWS Certified DevOps Engineer - Professional",
+    "vendor": "aws",
+    "code": "DOP-C02",
+    "status": "active",
+    "level": "professional",
+    "questions": 75,
+    "scored": 65,
+    "unscored": 10,
+    "durationMin": 180,
+    "passingScore": 750,
+    "feeUsd": 300,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html",
+    "checkedAt": "2026-10-10",
+    "suggestedAfter": [
+      "developer-associate",
+      "cloudops-engineer-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "SDLC Automation",
+        "weight": 22
+      },
+      {
+        "number": 2,
+        "name": "Configuration Management and IaC",
+        "weight": 17
+      },
+      {
+        "number": 3,
+        "name": "Resilient Cloud Solutions",
+        "weight": 15
+      },
+      {
+        "number": 4,
+        "name": "Monitoring and Logging",
+        "weight": 15
+      },
+      {
+        "number": 5,
+        "name": "Incident and Event Response",
+        "weight": 14
+      },
+      {
+        "number": 6,
+        "name": "Security and Compliance",
+        "weight": 17
+      }
+    ]
+  },
+  {
+    "slug": "developer-associate",
+    "name": "AWS Certified Developer - Associate",
+    "vendor": "aws",
+    "code": "DVA-C03",
+    "status": "active",
+    "level": "associate",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 130,
+    "passingScore": 720,
+    "feeUsd": 150,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-developer-associate/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html",
+    "checkedAt": "2026-11-08",
+    "suggestedAfter": [
+      "solutions-architect-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Development with AWS Services",
+        "weight": 30
+      },
+      {
+        "number": 2,
+        "name": "Security",
+        "weight": 26
+      },
+      {
+        "number": 3,
+        "name": "Testing and Deployment",
+        "weight": 22
+      },
+      {
+        "number": 4,
+        "name": "Troubleshooting and Optimization",
+        "weight": 22
+      }
+    ]
+  },
+  {
+    "slug": "generative-ai-developer-professional",
+    "name": "AWS Certified Generative AI Developer - Professional",
+    "vendor": "aws",
+    "code": "AIP-C01",
+    "status": "active",
+    "level": "professional",
+    "questions": 75,
+    "scored": 65,
+    "unscored": 10,
+    "durationMin": 180,
+    "passingScore": 750,
+    "feeUsd": 300,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html",
+    "checkedAt": "2026-10-10",
+    "suggestedAfter": [
+      "machine-learning-engineer-associate",
+      "developer-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Foundation Model Integration, Data Management, and Compliance",
+        "weight": 31
+      },
+      {
+        "number": 2,
+        "name": "Implementation and Integration",
+        "weight": 26
+      },
+      {
+        "number": 3,
+        "name": "AI Safety, Security, and Governance",
+        "weight": 20
+      },
+      {
+        "number": 4,
+        "name": "Operational Efficiency and Optimization for GenAI Applications",
+        "weight": 12
+      },
+      {
+        "number": 5,
+        "name": "Testing, Validation, and Troubleshooting",
+        "weight": 11
+      }
+    ]
+  },
+  {
+    "slug": "machine-learning-engineer-associate",
+    "name": "AWS Certified Machine Learning Engineer - Associate",
+    "vendor": "aws",
+    "code": "MLA-C02",
+    "status": "beta",
+    "level": "associate",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 130,
+    "passingScore": 720,
+    "feeUsd": 150,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "beta": {
+      "questions": 85,
+      "durationMin": 170,
+      "feeUsd": 75
+    },
+    "pageUrl": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html",
+    "checkedAt": "2026-10-10",
+    "suggestedAfter": [
+      "solutions-architect-associate",
+      "ai-practitioner"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Data Preparation for ML and AI",
+        "weight": 28
+      },
+      {
+        "number": 2,
+        "name": "ML Model and Foundation Model (FM) Development",
+        "weight": 24
+      },
+      {
+        "number": 3,
+        "name": "Deployment and Orchestration of ML and AI Workflows",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Operating, Monitoring, and Securing ML and AI Solutions",
+        "weight": 24
+      }
+    ]
+  },
+  {
+    "slug": "security-specialty",
+    "name": "AWS Certified Security - Specialty",
+    "vendor": "aws",
+    "code": "SCS-C03",
+    "status": "active",
+    "level": "specialty",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 170,
+    "passingScore": 750,
+    "feeUsd": 300,
+    "questionTypes": [
+      "single",
+      "multiple",
+      "ordering",
+      "matching"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-security-specialty/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html",
+    "checkedAt": "2026-10-10",
+    "suggestedAfter": [
+      "solutions-architect-associate",
+      "cloudops-engineer-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Detection",
+        "weight": 16
+      },
+      {
+        "number": 2,
+        "name": "Incident Response",
+        "weight": 14
+      },
+      {
+        "number": 3,
+        "name": "Infrastructure Security",
+        "weight": 18
+      },
+      {
+        "number": 4,
+        "name": "Identity and Access Management",
+        "weight": 20
+      },
+      {
+        "number": 5,
+        "name": "Data Protection",
+        "weight": 18
+      },
+      {
+        "number": 6,
+        "name": "Security Foundations and Governance",
+        "weight": 14
+      }
+    ]
+  },
+  {
+    "slug": "solutions-architect-associate",
+    "name": "AWS Certified Solutions Architect - Associate",
+    "vendor": "aws",
+    "code": "SAA-C03",
+    "status": "active",
+    "level": "associate",
+    "questions": 65,
+    "scored": 50,
+    "unscored": 15,
+    "durationMin": 130,
+    "passingScore": 720,
+    "feeUsd": 150,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+    "checkedAt": "2026-10-04",
+    "suggestedAfter": [
+      "cloud-practitioner"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design Secure Architectures",
+        "weight": 30
+      },
+      {
+        "number": 2,
+        "name": "Design Resilient Architectures",
+        "weight": 26
+      },
+      {
+        "number": 3,
+        "name": "Design High-Performing Architectures",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Design Cost-Optimized Architectures",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "slug": "solutions-architect-professional",
+    "name": "AWS Certified Solutions Architect - Professional",
+    "vendor": "aws",
+    "code": "SAP-C03",
+    "status": "active",
+    "level": "professional",
+    "questions": 75,
+    "scored": 65,
+    "unscored": 10,
+    "durationMin": 180,
+    "passingScore": 720,
+    "feeUsd": 300,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
+    "guideUrl": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html",
+    "checkedAt": "2026-11-08",
+    "suggestedAfter": [
+      "solutions-architect-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Architecture Design and Implementation Built for the Cloud",
+        "weight": 25
+      },
+      {
+        "number": 2,
+        "name": "Security, Compliance, and Governance",
+        "weight": 25
+      },
+      {
+        "number": 3,
+        "name": "Cost-Optimized Architecture Design",
+        "weight": 15
+      },
+      {
+        "number": 4,
+        "name": "Resilience, Migration, and Business Continuity",
+        "weight": 15
+      },
+      {
+        "number": 5,
+        "name": "Operational Excellence and Automation",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "slug": "azure-ai-apps-and-agents-developer",
+    "name": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+    "vendor": "microsoft",
+    "code": "AI-103",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103",
+    "checkedAt": "2026-10-18",
+    "suggestedAfter": [
+      "azure-ai-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Plan and manage an Azure AI solution",
+        "weight": 28
+      },
+      {
+        "number": 2,
+        "name": "Implement generative AI and agentic solutions",
+        "weight": 33
+      },
+      {
+        "number": 3,
+        "name": "Implement computer vision solutions",
+        "weight": 13
+      },
+      {
+        "number": 4,
+        "name": "Implement text analysis solutions",
+        "weight": 13
+      },
+      {
+        "number": 5,
+        "name": "Implement information extraction solutions",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "azure-ai-cloud-developer-associate",
+    "name": "Microsoft Certified: Azure AI Cloud Developer Associate",
+    "vendor": "microsoft",
+    "code": "AI-200",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-ai-cloud-developer-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-200",
+    "checkedAt": "2026-10-24",
+    "suggestedAfter": [
+      "azure-fundamentals",
+      "azure-ai-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Develop containerized solutions on Azure",
+        "weight": 22
+      },
+      {
+        "number": 2,
+        "name": "Develop AI solutions by using Azure data management services",
+        "weight": 33
+      },
+      {
+        "number": 3,
+        "name": "Connect to and consume Azure services",
+        "weight": 22
+      },
+      {
+        "number": 4,
+        "name": "Secure, monitor, troubleshoot Azure solutions",
+        "weight": 23
+      }
+    ]
+  },
+  {
+    "slug": "azure-ai-fundamentals",
+    "name": "Microsoft Certified: Azure AI Fundamentals",
+    "vendor": "microsoft",
+    "code": "AI-901",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 45,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-ai-fundamentals/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-901",
+    "checkedAt": "2026-10-18",
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Identify AI concepts and capabilities",
+        "weight": 42
+      },
+      {
+        "number": 2,
+        "name": "Implement AI solutions by using Microsoft Foundry",
+        "weight": 58
+      }
+    ]
+  },
+  {
+    "slug": "azure-administrator-associate",
+    "name": "Microsoft Certified: Azure Administrator Associate",
+    "vendor": "microsoft",
+    "code": "AZ-104",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-administrator/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-104",
+    "checkedAt": "2026-10-24",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Manage Azure identities and governance",
+        "weight": 24
+      },
+      {
+        "number": 2,
+        "name": "Implement and manage storage",
+        "weight": 19
+      },
+      {
+        "number": 3,
+        "name": "Deploy and manage Azure compute resources",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Implement and manage virtual networking",
+        "weight": 19
+      },
+      {
+        "number": 5,
+        "name": "Monitor and maintain Azure resources",
+        "weight": 14
+      }
+    ]
+  },
+  {
+    "slug": "azure-fundamentals",
+    "name": "Microsoft Certified: Azure Fundamentals",
+    "vendor": "microsoft",
+    "code": "AZ-900",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 45,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-fundamentals/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-900",
+    "checkedAt": "2026-10-22",
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Describe cloud concepts",
+        "weight": 28
+      },
+      {
+        "number": 2,
+        "name": "Describe Azure architecture and services",
+        "weight": 38
+      },
+      {
+        "number": 3,
+        "name": "Describe Azure management and governance",
+        "weight": 34
+      }
+    ]
+  },
+  {
+    "slug": "azure-network-engineer-associate",
+    "name": "Microsoft Certified: Azure Network Engineer Associate",
+    "vendor": "microsoft",
+    "code": "AZ-700",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-network-engineer-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-700",
+    "checkedAt": "2026-11-17",
+    "suggestedAfter": [
+      "azure-administrator-associate"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design and implement core networking infrastructure",
+        "weight": 28
+      },
+      {
+        "number": 2,
+        "name": "Design, implement, and manage connectivity services",
+        "weight": 23
+      },
+      {
+        "number": 3,
+        "name": "Design and implement application delivery services",
+        "weight": 18
+      },
+      {
+        "number": 4,
+        "name": "Design and implement private access to Azure services",
+        "weight": 13
+      },
+      {
+        "number": 5,
+        "name": "Design and implement Azure network security services",
+        "weight": 18
+      }
+    ]
+  },
+  {
+    "slug": "azure-solutions-architect-expert",
+    "name": "Microsoft Certified: Azure Solutions Architect Expert",
+    "vendor": "microsoft",
+    "code": "AZ-305",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/azure-solutions-architect/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-305",
+    "checkedAt": "2026-10-24",
+    "suggestedAfter": [
+      "azure-administrator-associate"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design identity, governance, and monitoring solutions",
+        "weight": 27
+      },
+      {
+        "number": 2,
+        "name": "Design data storage solutions",
+        "weight": 22
+      },
+      {
+        "number": 3,
+        "name": "Design business continuity solutions",
+        "weight": 18
+      },
+      {
+        "number": 4,
+        "name": "Design infrastructure solutions",
+        "weight": 33
+      }
+    ]
+  },
+  {
+    "slug": "cloud-and-ai-security-engineer-associate",
+    "name": "Microsoft Certified: Cloud and AI Security Engineer Associate",
+    "vendor": "microsoft",
+    "code": "SC-500",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-500",
+    "checkedAt": "2026-10-31",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Manage identity, access, and governance",
+        "weight": 24
+      },
+      {
+        "number": 2,
+        "name": "Secure storage, databases, and networking",
+        "weight": 29
+      },
+      {
+        "number": 3,
+        "name": "Secure compute",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Manage and monitor security posture",
+        "weight": 23
+      }
+    ]
+  },
+  {
+    "slug": "cybersecurity-architect-expert",
+    "name": "Microsoft Certified: Cybersecurity Architect Expert",
+    "vendor": "microsoft",
+    "code": "SC-100",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/cybersecurity-architect-expert/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-100",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "security-operations-analyst-associate"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design solutions that align with security best practices and priorities",
+        "weight": 22
+      },
+      {
+        "number": 2,
+        "name": "Design security operations, identity, and compliance capabilities",
+        "weight": 28
+      },
+      {
+        "number": 3,
+        "name": "Design security solutions for infrastructure",
+        "weight": 28
+      },
+      {
+        "number": 4,
+        "name": "Design security solutions for applications and data",
+        "weight": 22
+      }
+    ]
+  },
+  {
+    "slug": "azure-devops-engineer-expert",
+    "name": "Microsoft Certified: DevOps Engineer Expert",
+    "vendor": "microsoft",
+    "code": "AZ-400",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/devops-engineer/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-400",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "azure-administrator-associate"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design and implement processes and communications",
+        "weight": 13
+      },
+      {
+        "number": 2,
+        "name": "Design and implement a source control strategy",
+        "weight": 13
+      },
+      {
+        "number": 3,
+        "name": "Design and implement build and release pipelines",
+        "weight": 54
+      },
+      {
+        "number": 4,
+        "name": "Develop a security and compliance plan",
+        "weight": 13
+      },
+      {
+        "number": 5,
+        "name": "Implement an instrumentation strategy",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "slug": "fabric-analytics-engineer-associate",
+    "name": "Microsoft Certified: Fabric Analytics Engineer Associate",
+    "vendor": "microsoft",
+    "code": "DP-600",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/fabric-analytics-engineer-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/dp-600",
+    "checkedAt": "2026-11-27",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Maintain a data analytics solution",
+        "weight": 27
+      },
+      {
+        "number": 2,
+        "name": "Prepare data",
+        "weight": 46
+      },
+      {
+        "number": 3,
+        "name": "Implement and manage semantic models",
+        "weight": 27
+      }
+    ]
+  },
+  {
+    "slug": "fabric-data-engineer-associate",
+    "name": "Microsoft Certified: Fabric Data Engineer Associate",
+    "vendor": "microsoft",
+    "code": "DP-700",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/fabric-data-engineer-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/dp-700",
+    "checkedAt": "2026-10-28",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Implement and manage an analytics solution",
+        "weight": 33
+      },
+      {
+        "number": 2,
+        "name": "Ingest and transform data",
+        "weight": 33
+      },
+      {
+        "number": 3,
+        "name": "Monitor and optimize an analytics solution",
+        "weight": 34
+      }
+    ]
+  },
+  {
+    "slug": "identity-and-access-administrator-associate",
+    "name": "Microsoft Certified: Identity and Access Administrator Associate",
+    "vendor": "microsoft",
+    "code": "SC-300",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/identity-and-access-administrator/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-300",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Implement and manage user identities",
+        "weight": 24
+      },
+      {
+        "number": 2,
+        "name": "Implement authentication and access management",
+        "weight": 29
+      },
+      {
+        "number": 3,
+        "name": "Plan and implement workload identities",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Plan and automate identity governance",
+        "weight": 23
+      }
+    ]
+  },
+  {
+    "slug": "information-security-administrator-associate",
+    "name": "Microsoft Certified: Information Security Administrator Associate",
+    "vendor": "microsoft",
+    "code": "SC-401",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/information-security-administrator/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-401",
+    "checkedAt": "2026-11-15",
+    "suggestedAfter": [
+      "security-compliance-and-identity-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Implement information protection",
+        "weight": 34
+      },
+      {
+        "number": 2,
+        "name": "Implement data loss prevention and retention",
+        "weight": 33
+      },
+      {
+        "number": 3,
+        "name": "Manage risks, alerts, and activities",
+        "weight": 33
+      }
+    ]
+  },
+  {
+    "slug": "mlops-engineer-associate",
+    "name": "Microsoft Certified: Machine Learning Operations Engineer Associate",
+    "vendor": "microsoft",
+    "code": "AI-300",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-300",
+    "checkedAt": "2026-11-01",
+    "suggestedAfter": [
+      "azure-ai-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design and implement an MLOps infrastructure",
+        "weight": 19
+      },
+      {
+        "number": 2,
+        "name": "Implement machine learning model lifecycle and operations",
+        "weight": 30
+      },
+      {
+        "number": 3,
+        "name": "Design and implement a GenAIOps infrastructure",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Implement generative AI quality assurance and observability",
+        "weight": 14
+      },
+      {
+        "number": 5,
+        "name": "Optimize generative AI systems and model performance",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "power-bi-data-analyst-associate",
+    "name": "Microsoft Certified: Power BI Data Analyst Associate",
+    "vendor": "microsoft",
+    "code": "PL-300",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/power-bi-data-analyst-associate/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/pl-300",
+    "checkedAt": "2026-10-31",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Prepare the data",
+        "weight": 28
+      },
+      {
+        "number": 2,
+        "name": "Model the data",
+        "weight": 27
+      },
+      {
+        "number": 3,
+        "name": "Visualize and analyze the data",
+        "weight": 27
+      },
+      {
+        "number": 4,
+        "name": "Manage and secure Power BI",
+        "weight": 18
+      }
+    ]
+  },
+  {
+    "slug": "security-operations-analyst-associate",
+    "name": "Microsoft Certified: Security Operations Analyst Associate",
+    "vendor": "microsoft",
+    "code": "SC-200",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/security-operations-analyst/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-200",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "azure-fundamentals"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Manage a security operations environment",
+        "weight": 41
+      },
+      {
+        "number": 2,
+        "name": "Respond to security incidents",
+        "weight": 37
+      },
+      {
+        "number": 3,
+        "name": "Perform threat hunting",
+        "weight": 22
+      }
+    ]
+  },
+  {
+    "slug": "security-compliance-and-identity-fundamentals",
+    "name": "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
+    "vendor": "microsoft",
+    "code": "SC-900",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 45,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/security-compliance-and-identity-fundamentals/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-900",
+    "checkedAt": "2026-10-25",
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Describe the concepts of security, compliance, and identity",
+        "weight": 13
+      },
+      {
+        "number": 2,
+        "name": "Describe the capabilities of Microsoft Entra",
+        "weight": 28
+      },
+      {
+        "number": 3,
+        "name": "Describe the capabilities of Microsoft security solutions",
+        "weight": 37
+      },
+      {
+        "number": 4,
+        "name": "Describe the capabilities of Microsoft compliance solutions",
+        "weight": 22
+      }
+    ]
+  },
+  {
+    "slug": "associate-cloud-engineer",
+    "name": "Google Cloud Certified Associate Cloud Engineer",
+    "vendor": "google",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "feeUsd": 125,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/cloud-engineer",
+    "guideUrl": "https://services.google.com/fh/files/misc/associate_cloud_engineer_exam_guide_english.pdf",
+    "checkedAt": "2026-10-18",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Setting up a cloud solution environment",
+        "weight": 20
+      },
+      {
+        "number": 2,
+        "name": "Planning and implementing a cloud solution",
+        "weight": 30
+      },
+      {
+        "number": 3,
+        "name": "Ensuring the successful operation of a cloud solution",
+        "weight": 30
+      },
+      {
+        "number": 4,
+        "name": "Configuring access and security",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "slug": "associate-data-practitioner",
+    "name": "Google Cloud Certified Associate Data Practitioner",
+    "vendor": "google",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "feeUsd": 125,
+    "questionTypes": [
+      "single"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/data-practitioner",
+    "guideUrl": "https://services.google.com/fh/files/misc/v1.0_associate_data_practitioner_exam_guide_english.pdf",
+    "checkedAt": "2026-11-11",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Data Preparation and Ingestion",
+        "weight": 30
+      },
+      {
+        "number": 2,
+        "name": "Data Analysis and Presentation",
+        "weight": 27
+      },
+      {
+        "number": 3,
+        "name": "Data Pipeline Orchestration",
+        "weight": 18
+      },
+      {
+        "number": 4,
+        "name": "Data Management",
+        "weight": 25
+      }
+    ]
+  },
+  {
+    "slug": "generative-ai-leader",
+    "name": "Google Cloud Certified Generative AI Leader",
+    "vendor": "google",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 90,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/generative-ai-leader",
+    "guideUrl": "https://services.google.com/fh/files/misc/generative_ai_leader_exam_guide_english.pdf",
+    "checkedAt": "2026-10-18",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Fundamentals of gen AI",
+        "weight": 30
+      },
+      {
+        "number": 2,
+        "name": "Google Cloud's gen AI offerings",
+        "weight": 35
+      },
+      {
+        "number": 3,
+        "name": "Techniques to improve gen AI model output",
+        "weight": 20
+      },
+      {
+        "number": 4,
+        "name": "Business strategies for a successful gen AI solution",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "slug": "professional-cloud-architect",
+    "name": "Google Cloud Certified Professional Cloud Architect",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/cloud-architect",
+    "guideUrl": "https://services.google.com/fh/files/misc/professional_cloud_architect_exam_guide_english.pdf",
+    "checkedAt": "2026-10-18",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official-rounded",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Designing and planning a cloud solution architecture",
+        "weight": 25
+      },
+      {
+        "number": 2,
+        "name": "Managing and provisioning a cloud solution infrastructure",
+        "weight": 18
+      },
+      {
+        "number": 3,
+        "name": "Designing for security and compliance",
+        "weight": 17
+      },
+      {
+        "number": 4,
+        "name": "Analyzing and optimizing technical and business processes",
+        "weight": 15
+      },
+      {
+        "number": 5,
+        "name": "Managing implementation",
+        "weight": 13
+      },
+      {
+        "number": 6,
+        "name": "Ensuring solution and operations excellence",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "professional-cloud-devops-engineer",
+    "name": "Google Cloud Certified Professional Cloud DevOps Engineer",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/cloud-devops-engineer",
+    "guideUrl": "https://services.google.com/fh/files/misc/112326_professional_cloud_devops_engineer_exam_guide_english.pdf",
+    "checkedAt": "2026-11-08",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Establishing and bootstrapping foundational infrastructure and organizational governance",
+        "weight": 18
+      },
+      {
+        "number": 2,
+        "name": "Building, implementing, and maintaining CI/CD pipelines, including continuous testing, for application, infrastructure, and ML workloads",
+        "weight": 30
+      },
+      {
+        "number": 3,
+        "name": "Applying site reliability engineering practices",
+        "weight": 18
+      },
+      {
+        "number": 4,
+        "name": "Implementing observability practices and troubleshooting issues",
+        "weight": 22
+      },
+      {
+        "number": 5,
+        "name": "Optimizing performance and cost",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "professional-cloud-developer",
+    "name": "Google Cloud Certified Professional Cloud Developer",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/cloud-developer",
+    "guideUrl": "https://services.google.com/fh/files/misc/professional_cloud_developer_exam_guide_english.pdf",
+    "checkedAt": "2026-11-16",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Designing highly scalable, secure, and reliable cloud-native applications",
+        "weight": 32
+      },
+      {
+        "number": 2,
+        "name": "Building and testing applications",
+        "weight": 23
+      },
+      {
+        "number": 3,
+        "name": "Configuring cloud-native applications for deployment",
+        "weight": 24
+      },
+      {
+        "number": 4,
+        "name": "Integrating applications with Google Cloud services",
+        "weight": 21
+      }
+    ]
+  },
+  {
+    "slug": "professional-cloud-network-engineer",
+    "name": "Google Cloud Certified Professional Cloud Network Engineer",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/cloud-network-engineer",
+    "guideUrl": "https://services.google.com/fh/files/misc/042426_professional_cloud_network_engineer_exam_guide_english.pdf",
+    "checkedAt": "2026-11-13",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Designing and planning a Google Cloud VPC network",
+        "weight": 21
+      },
+      {
+        "number": 2,
+        "name": "Implementing a VPC network",
+        "weight": 20
+      },
+      {
+        "number": 3,
+        "name": "Configuring managed network services",
+        "weight": 16
+      },
+      {
+        "number": 4,
+        "name": "Configuring and implementing hybrid and multicloud network interconnectivity",
+        "weight": 16
+      },
+      {
+        "number": 5,
+        "name": "Managing, monitoring, and troubleshooting network operations",
+        "weight": 14
+      },
+      {
+        "number": 6,
+        "name": "Configuring, implementing and managing a cloud network security solution",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "professional-cloud-security-engineer",
+    "name": "Google Cloud Certified Professional Cloud Security Engineer",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/cloud-security-engineer",
+    "guideUrl": "https://services.google.com/fh/files/misc/professional_cloud_security_engineer_exam_guide_english.pdf",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Configuring access",
+        "weight": 25
+      },
+      {
+        "number": 2,
+        "name": "Securing communications and establishing boundary protection",
+        "weight": 22
+      },
+      {
+        "number": 3,
+        "name": "Ensuring data protection",
+        "weight": 23
+      },
+      {
+        "number": 4,
+        "name": "Managing operations",
+        "weight": 19
+      },
+      {
+        "number": 5,
+        "name": "Supporting compliance requirements",
+        "weight": 11
+      }
+    ]
+  },
+  {
+    "slug": "professional-data-engineer",
+    "name": "Google Cloud Certified Professional Data Engineer",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/data-engineer",
+    "guideUrl": "https://services.google.com/fh/files/misc/professional_data_engineer_exam_guide_english.pdf",
+    "checkedAt": "2026-10-24",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Designing data processing systems",
+        "weight": 22
+      },
+      {
+        "number": 2,
+        "name": "Ingesting and processing the data",
+        "weight": 25
+      },
+      {
+        "number": 3,
+        "name": "Storing the data",
+        "weight": 20
+      },
+      {
+        "number": 4,
+        "name": "Preparing and using data for analysis",
+        "weight": 15
+      },
+      {
+        "number": 5,
+        "name": "Maintaining and automating data workloads",
+        "weight": 18
+      }
+    ]
+  },
+  {
+    "slug": "professional-machine-learning-engineer",
+    "name": "Google Cloud Certified Professional Machine Learning Engineer",
+    "vendor": "google",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+    "guideUrl": "https://services.google.com/fh/files/misc/professional_machine_learning_engineer_exam_guide_english_new.pdf",
+    "checkedAt": "2026-10-31",
+    "suggestedAfter": [
+      "associate-cloud-engineer"
+    ],
+    "weightSource": "official-rounded",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Architecting low-code AI solutions",
+        "weight": 13
+      },
+      {
+        "number": 2,
+        "name": "Collaborating within and across teams to manage data and models",
+        "weight": 16
+      },
+      {
+        "number": 3,
+        "name": "Scaling prototypes into ML models",
+        "weight": 20
+      },
+      {
+        "number": 4,
+        "name": "Serving and scaling models",
+        "weight": 20
+      },
+      {
+        "number": 5,
+        "name": "Automating and orchestrating ML pipelines",
+        "weight": 18
+      },
+      {
+        "number": 6,
+        "name": "Monitoring AI solutions",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "apache-spark-developer-associate-databricks",
+    "name": "Databricks Certified Associate Developer for Apache Spark",
+    "vendor": "databricks",
+    "status": "active",
+    "level": "associate",
+    "scored": 45,
+    "durationMin": 90,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "pageUrl": "https://www.databricks.com/learn/certification/apache-spark-developer-associate",
+    "guideUrl": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-associate-developer-apache-spark-exam-guide-august-2026.pdf",
+    "checkedAt": "2026-11-15",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Apache Spark Architecture and Components",
+        "weight": 20
+      },
+      {
+        "number": 2,
+        "name": "Using Spark SQL",
+        "weight": 20
+      },
+      {
+        "number": 3,
+        "name": "Developing Apache Spark DataFrame/DataSet API Applications",
+        "weight": 30
+      },
+      {
+        "number": 4,
+        "name": "Troubleshooting and Tuning Apache Spark DataFrame API Applications",
+        "weight": 10
+      },
+      {
+        "number": 5,
+        "name": "Structured Streaming",
+        "weight": 10
+      },
+      {
+        "number": 6,
+        "name": "Using Spark Connect to Deploy Applications",
+        "weight": 5
+      },
+      {
+        "number": 7,
+        "name": "Using Pandas API on Spark",
+        "weight": 5
+      }
+    ]
+  },
+  {
+    "slug": "data-analyst-associate-databricks",
+    "name": "Databricks Certified Data Analyst Associate",
+    "vendor": "databricks",
+    "status": "active",
+    "level": "associate",
+    "scored": 45,
+    "durationMin": 90,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "pageUrl": "https://www.databricks.com/learn/certification/data-analyst-associate",
+    "guideUrl": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Analyst-Associate-Exam-Guide-August-2026.pdf",
+    "checkedAt": "2026-11-12",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Understanding of Databricks Data Intelligence Platform (Lakehouse Platform)",
+        "weight": 11
+      },
+      {
+        "number": 2,
+        "name": "Managing Data",
+        "weight": 8
+      },
+      {
+        "number": 3,
+        "name": "Importing Data",
+        "weight": 5
+      },
+      {
+        "number": 4,
+        "name": "Executing queries using Databricks SQL and Databricks SQL Warehouses",
+        "weight": 20
+      },
+      {
+        "number": 5,
+        "name": "Analyzing Queries",
+        "weight": 15
+      },
+      {
+        "number": 6,
+        "name": "Working with Dashboards and Visualizations in Databricks",
+        "weight": 16
+      },
+      {
+        "number": 7,
+        "name": "Developing, Sharing, and Maintaining AI/BI Genie Agents (Genie Spaces)",
+        "weight": 12
+      },
+      {
+        "number": 8,
+        "name": "Data Modeling with Databricks SQL",
+        "weight": 5
+      },
+      {
+        "number": 9,
+        "name": "Securing Data",
+        "weight": 8
+      }
+    ]
+  },
+  {
+    "slug": "data-engineer-associate-databricks",
+    "name": "Databricks Certified Data Engineer Associate",
+    "vendor": "databricks",
+    "status": "active",
+    "level": "associate",
+    "scored": 45,
+    "durationMin": 90,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "pageUrl": "https://www.databricks.com/learn/certification/data-engineer-associate",
+    "guideUrl": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Associate-Exam-Guide-August-2026.pdf",
+    "checkedAt": "2026-11-27",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Databricks Intelligence Platform",
+        "weight": 6
+      },
+      {
+        "number": 2,
+        "name": "Data Ingestion and Loading",
+        "weight": 21
+      },
+      {
+        "number": 3,
+        "name": "Data Transformation and Modeling",
+        "weight": 22
+      },
+      {
+        "number": 4,
+        "name": "Working with Lakeflow Jobs",
+        "weight": 16
+      },
+      {
+        "number": 5,
+        "name": "Implementing CI/CD",
+        "weight": 10
+      },
+      {
+        "number": 6,
+        "name": "Troubleshooting, Monitoring, and Optimization",
+        "weight": 10
+      },
+      {
+        "number": 7,
+        "name": "Governance and Security",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "slug": "data-engineer-professional-databricks",
+    "name": "Databricks Certified Data Engineer Professional",
+    "vendor": "databricks",
+    "status": "active",
+    "level": "professional",
+    "scored": 60,
+    "durationMin": 120,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "pageUrl": "https://www.databricks.com/learn/certification/data-engineer-professional",
+    "guideUrl": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Professional-Exam-Guide-9-Oct-2026.pdf",
+    "checkedAt": "2026-11-01",
+    "suggestedAfter": [
+      "data-engineer-associate-databricks"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Developing Code for Data Processing using Python and SQL",
+        "weight": 23
+      },
+      {
+        "number": 2,
+        "name": "Data Ingestion & Acquisition",
+        "weight": 12
+      },
+      {
+        "number": 3,
+        "name": "Data Manipulation",
+        "weight": 12
+      },
+      {
+        "number": 4,
+        "name": "Monitoring and Alerting",
+        "weight": 10
+      },
+      {
+        "number": 5,
+        "name": "Cost & Performance Optimization",
+        "weight": 15
+      },
+      {
+        "number": 6,
+        "name": "Ensuring Data Security and Compliance",
+        "weight": 8
+      },
+      {
+        "number": 7,
+        "name": "Data Governance",
+        "weight": 5
+      },
+      {
+        "number": 8,
+        "name": "Debugging and Deploying",
+        "weight": 10
+      },
+      {
+        "number": 9,
+        "name": "Data Modeling",
+        "weight": 5
+      }
+    ]
+  },
+  {
+    "slug": "generative-ai-engineer-associate-databricks",
+    "name": "Databricks Certified Generative AI Engineer Associate",
+    "vendor": "databricks",
+    "status": "active",
+    "level": "associate",
+    "scored": 45,
+    "durationMin": 90,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "pageUrl": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+    "guideUrl": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-gen-ai-associate-exam-guide-august-2026.pdf",
+    "checkedAt": "2026-11-01",
+    "suggestedAfter": [
+      "data-engineer-associate-databricks"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Design Applications",
+        "weight": 14
+      },
+      {
+        "number": 2,
+        "name": "Data Preparation",
+        "weight": 14
+      },
+      {
+        "number": 3,
+        "name": "Application Development",
+        "weight": 30
+      },
+      {
+        "number": 4,
+        "name": "Assembling and Deploying Applications",
+        "weight": 22
+      },
+      {
+        "number": 5,
+        "name": "Governance",
+        "weight": 8
+      },
+      {
+        "number": 6,
+        "name": "Evaluation and Monitoring",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "machine-learning-associate-databricks",
+    "name": "Databricks Certified Machine Learning Associate",
+    "vendor": "databricks",
+    "status": "active",
+    "level": "associate",
+    "scored": 48,
+    "durationMin": 90,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "code",
+      "passingScore"
+    ],
+    "pageUrl": "https://www.databricks.com/learn/certification/machine-learning-associate",
+    "guideUrl": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Machine-Learning-Associate-Exam-Guide-August-2026.pdf",
+    "checkedAt": "2026-11-11",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Databricks Machine Learning",
+        "weight": 38
+      },
+      {
+        "number": 2,
+        "name": "Data Processing",
+        "weight": 19
+      },
+      {
+        "number": 3,
+        "name": "Model Development",
+        "weight": 31
+      },
+      {
+        "number": 4,
+        "name": "Model Deployment",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "terraform-associate",
+    "name": "HashiCorp Certified: Terraform Associate",
+    "vendor": "hashicorp",
+    "code": "004",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 60,
+    "feeUsd": 70.5,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions",
+      "passingScore"
+    ],
+    "pageUrl": "https://developer.hashicorp.com/certifications/terraform-associate",
+    "guideUrl": "https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004",
+    "checkedAt": "2026-10-18",
+    "suggestedAfter": [
+      "cloud-practitioner"
+    ],
+    "weightSource": "none",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Infrastructure as Code (IaC) with Terraform"
+      },
+      {
+        "number": 2,
+        "name": "Terraform fundamentals"
+      },
+      {
+        "number": 3,
+        "name": "Core Terraform workflow"
+      },
+      {
+        "number": 4,
+        "name": "Terraform configuration"
+      },
+      {
+        "number": 5,
+        "name": "Terraform modules"
+      },
+      {
+        "number": 6,
+        "name": "Terraform state management"
+      },
+      {
+        "number": 7,
+        "name": "Maintain infrastructure with Terraform"
+      },
+      {
+        "number": 8,
+        "name": "HCP Terraform"
+      }
+    ]
+  },
+  {
+    "slug": "terraform-infrastructure-engineer-professional",
+    "name": "HashiCorp Certified: Terraform Infrastructure Engineer Professional",
+    "vendor": "hashicorp",
+    "code": "002",
+    "status": "active",
+    "level": "professional",
+    "durationMin": 90,
+    "feeUsd": 200,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions",
+      "passingScore"
+    ],
+    "pageUrl": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
+    "guideUrl": "https://developer.hashicorp.com/terraform/tutorials/certification-infra-professional/cert-pro-review",
+    "checkedAt": "2026-11-07",
+    "suggestedAfter": [
+      "terraform-associate"
+    ],
+    "weightSource": "none",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Scalable Terraform Configuration Design"
+      },
+      {
+        "number": 2,
+        "name": "Terraform State and Backend Operations"
+      },
+      {
+        "number": 3,
+        "name": "Infrastructure Lifecycle and Operations"
+      },
+      {
+        "number": 4,
+        "name": "CI/CD and Automation Workflows"
+      },
+      {
+        "number": 5,
+        "name": "Terraform Security and Governance"
+      },
+      {
+        "number": 6,
+        "name": "Advanced Module Usage and Registry Practices"
+      },
+      {
+        "number": 7,
+        "name": "HCP Terraform / Enterprise Operations"
+      }
+    ]
+  },
+  {
+    "slug": "vault-associate",
+    "name": "HashiCorp Certified: Vault Associate",
+    "vendor": "hashicorp",
+    "code": "003",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 60,
+    "feeUsd": 70.5,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions",
+      "passingScore"
+    ],
+    "pageUrl": "https://developer.hashicorp.com/certifications/vault-associate",
+    "guideUrl": "https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-review-003",
+    "checkedAt": "2026-11-08",
+    "weightSource": "none",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Authentication methods"
+      },
+      {
+        "number": 2,
+        "name": "Vault policies"
+      },
+      {
+        "number": 3,
+        "name": "Vault tokens"
+      },
+      {
+        "number": 4,
+        "name": "Vault leases"
+      },
+      {
+        "number": 5,
+        "name": "Secrets engines"
+      },
+      {
+        "number": 6,
+        "name": "Encryption as a service"
+      },
+      {
+        "number": 7,
+        "name": "Vault architecture fundamentals"
+      },
+      {
+        "number": 8,
+        "name": "Vault deployment architecture"
+      },
+      {
+        "number": 9,
+        "name": "Access management architecture"
+      }
+    ]
+  },
+  {
+    "slug": "kubernetes-cloud-native-associate",
+    "name": "Kubernetes and Cloud Native Associate",
+    "vendor": "cncf",
+    "code": "KCNA",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 90,
+    "passingPercent": 75,
+    "feeUsd": 250,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
+    "guideUrl": "https://github.com/cncf/curriculum/blob/master/KCNA_Curriculum.pdf",
+    "checkedAt": "2026-10-18",
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Kubernetes Fundamentals",
+        "weight": 44
+      },
+      {
+        "number": 2,
+        "name": "Container Orchestration",
+        "weight": 28
+      },
+      {
+        "number": 3,
+        "name": "Cloud Native Application Delivery",
+        "weight": 16
+      },
+      {
+        "number": 4,
+        "name": "Cloud Native Architecture",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "kubernetes-cloud-native-security-associate",
+    "name": "Kubernetes and Cloud Native Security Associate",
+    "vendor": "cncf",
+    "code": "KCSA",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 90,
+    "passingPercent": 75,
+    "feeUsd": 250,
+    "questionTypes": [
+      "single"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+    "guideUrl": "https://github.com/cncf/curriculum/blob/master/KCSA%20Curriculum.pdf",
+    "checkedAt": "2026-11-08",
+    "suggestedAfter": [
+      "kubernetes-cloud-native-associate"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Overview of Cloud Native Security",
+        "weight": 14
+      },
+      {
+        "number": 2,
+        "name": "Kubernetes Cluster Component Security",
+        "weight": 22
+      },
+      {
+        "number": 3,
+        "name": "Kubernetes Security Fundamentals",
+        "weight": 22
+      },
+      {
+        "number": 4,
+        "name": "Kubernetes Threat Model",
+        "weight": 16
+      },
+      {
+        "number": 5,
+        "name": "Platform Security",
+        "weight": 16
+      },
+      {
+        "number": 6,
+        "name": "Compliance and Security Frameworks",
+        "weight": 10
+      }
+    ]
+  },
+  {
+    "slug": "agentic-ai-developer",
+    "name": "GitHub Certified: Agentic AI Developer",
+    "vendor": "github",
+    "code": "GH-600",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "passingScore": 700,
+    "feeUsd": 165,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/agentic-ai-developer/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/gh-600",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "github-copilot"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Prepare agent architecture and SDLC processes",
+        "weight": 18
+      },
+      {
+        "number": 2,
+        "name": "Implement tool use and environment interaction",
+        "weight": 22
+      },
+      {
+        "number": 3,
+        "name": "Manage memory, state, and execution",
+        "weight": 12
+      },
+      {
+        "number": 4,
+        "name": "Perform evaluation, error analysis, and tuning",
+        "weight": 18
+      },
+      {
+        "number": 5,
+        "name": "Orchestrate multi-agent coordination",
+        "weight": 18
+      },
+      {
+        "number": 6,
+        "name": "Implement guardrails and accountability",
+        "weight": 12
+      }
+    ]
+  },
+  {
+    "slug": "github-actions",
+    "name": "GitHub Certified: GitHub Actions",
+    "vendor": "github",
+    "code": "GH-200",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/github-actions/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/gh-200",
+    "checkedAt": "2026-10-31",
+    "suggestedAfter": [
+      "github-foundations"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Author and manage workflows",
+        "weight": 24
+      },
+      {
+        "number": 2,
+        "name": "Consume and troubleshoot workflows",
+        "weight": 19
+      },
+      {
+        "number": 3,
+        "name": "Author and maintain actions",
+        "weight": 19
+      },
+      {
+        "number": 4,
+        "name": "Manage GitHub Actions for the enterprise",
+        "weight": 24
+      },
+      {
+        "number": 5,
+        "name": "Secure and optimize automation",
+        "weight": 14
+      }
+    ]
+  },
+  {
+    "slug": "github-administration",
+    "name": "GitHub Certified: GitHub Administration",
+    "vendor": "github",
+    "code": "GH-100",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/github-administration/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/gh-100",
+    "checkedAt": "2026-11-14",
+    "suggestedAfter": [
+      "github-foundations"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Manage GitHub identities and access",
+        "weight": 19
+      },
+      {
+        "number": 2,
+        "name": "Administer GitHub Enterprise environment",
+        "weight": 14
+      },
+      {
+        "number": 3,
+        "name": "Implement secure software development and compliance",
+        "weight": 30
+      },
+      {
+        "number": 4,
+        "name": "Manage GitHub Actions",
+        "weight": 24
+      },
+      {
+        "number": 5,
+        "name": "Monitor and optimize GitHub usage",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "github-advanced-security",
+    "name": "GitHub Certified: GitHub Advanced Security",
+    "vendor": "github",
+    "code": "GH-500",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/github-advanced-security/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/gh-500",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "github-copilot"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Describe GitHub Security suites, features, and ecosystem",
+        "weight": 19
+      },
+      {
+        "number": 2,
+        "name": "Configure and use Secret Protection (formerly secret scanning)",
+        "weight": 19
+      },
+      {
+        "number": 3,
+        "name": "Configure and use supply chain security (formerly Dependabot/Dependency Review)",
+        "weight": 18
+      },
+      {
+        "number": 4,
+        "name": "Configure and use Code Security (formerly Code Scanning with CodeQL)",
+        "weight": 13
+      },
+      {
+        "number": 5,
+        "name": "Security operations: best practices, prioritization, and remediation",
+        "weight": 18
+      },
+      {
+        "number": 6,
+        "name": "GitHub Security suites administration",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Certified: GitHub Copilot",
+    "vendor": "github",
+    "code": "GH-300",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/github-copilot/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/gh-300",
+    "checkedAt": "2026-10-25",
+    "suggestedAfter": [
+      "github-foundations"
+    ],
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Use GitHub Copilot responsibly",
+        "weight": 19
+      },
+      {
+        "number": 2,
+        "name": "Use GitHub Copilot features",
+        "weight": 29
+      },
+      {
+        "number": 3,
+        "name": "Understand GitHub Copilot data and architecture",
+        "weight": 13
+      },
+      {
+        "number": 4,
+        "name": "Apply prompt engineering and context crafting",
+        "weight": 13
+      },
+      {
+        "number": 5,
+        "name": "Improve developer productivity with GitHub Copilot",
+        "weight": 13
+      },
+      {
+        "number": 6,
+        "name": "Configure privacy, content exclusions, and safeguards",
+        "weight": 13
+      }
+    ]
+  },
+  {
+    "slug": "github-foundations",
+    "name": "GitHub Certified: GitHub Foundations",
+    "vendor": "github",
+    "code": "GH-900",
+    "status": "active",
+    "level": "foundational",
+    "durationMin": 100,
+    "passingScore": 700,
+    "feeUsd": 99,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notPublished": [
+      "questions"
+    ],
+    "pageUrl": "https://learn.microsoft.com/credentials/certifications/github-foundations/",
+    "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/gh-900",
+    "checkedAt": "2026-10-26",
+    "weightSource": "midpoint-of-range",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Understand Git and GitHub basics",
+        "weight": 30
+      },
+      {
+        "number": 2,
+        "name": "Work with GitHub repositories",
+        "weight": 13
+      },
+      {
+        "number": 3,
+        "name": "Collaborate using GitHub",
+        "weight": 14
+      },
+      {
+        "number": 4,
+        "name": "Apply modern development practices",
+        "weight": 13
+      },
+      {
+        "number": 5,
+        "name": "Manage projects with GitHub",
+        "weight": 8
+      },
+      {
+        "number": 6,
+        "name": "Understand privacy, security, and administration",
+        "weight": 14
+      },
+      {
+        "number": 7,
+        "name": "Explore the GitHub community",
+        "weight": 8
+      }
+    ]
+  },
+  {
+    "slug": "claude-certified-architect-foundations",
+    "name": "Claude Certified Architect – Foundations",
+    "vendor": "anthropic",
+    "code": "CCAR-F",
+    "status": "active",
+    "level": "associate",
+    "durationMin": 120,
+    "passingScore": 720,
+    "feeUsd": 125,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "notInListYet": [
+      "questions"
+    ],
+    "pageUrl": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
+    "guideUrl": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf",
+    "checkedAt": "2026-11-20",
+    "suggestedAfter": [
+      "ai-practitioner"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Agentic Architecture & Orchestration",
+        "weight": 27
+      },
+      {
+        "number": 2,
+        "name": "Tool Design & MCP Integration",
+        "weight": 18
+      },
+      {
+        "number": 3,
+        "name": "Claude Code Configuration & Workflows",
+        "weight": 20
+      },
+      {
+        "number": 4,
+        "name": "Prompt Engineering & Structured Output",
+        "weight": 20
+      },
+      {
+        "number": 5,
+        "name": "Context Management & Reliability",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "slug": "claude-certified-architect-professional",
+    "name": "Claude Certified Architect – Professional",
+    "vendor": "anthropic",
+    "code": "CCAR-P",
+    "status": "active",
+    "level": "professional",
+    "questions": 70,
+    "scored": 60,
+    "unscored": 10,
+    "durationMin": 120,
+    "passingScore": 720,
+    "feeUsd": 175,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
+    "guideUrl": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf",
+    "checkedAt": "2026-11-20",
+    "suggestedAfter": [
+      "claude-certified-architect-foundations"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Solution Design and Architecture",
+        "weight": 18
+      },
+      {
+        "number": 2,
+        "name": "Claude Models, Prompting, and Context Engineering",
+        "weight": 13
+      },
+      {
+        "number": 3,
+        "name": "Integration",
+        "weight": 21
+      },
+      {
+        "number": 4,
+        "name": "Evaluation, Testing, and Optimization",
+        "weight": 17
+      },
+      {
+        "number": 5,
+        "name": "Governance, Safety, and Risk Management",
+        "weight": 16
+      },
+      {
+        "number": 6,
+        "name": "Stakeholder Communication and Lifecycle Management",
+        "weight": 7
+      },
+      {
+        "number": 7,
+        "name": "Developer Productivity and Operational Enablement",
+        "weight": 8
+      }
+    ]
+  },
+  {
+    "slug": "claude-certified-developer-foundations",
+    "name": "Claude Certified Developer – Foundations",
+    "vendor": "anthropic",
+    "code": "CCDV-F",
+    "status": "active",
+    "level": "associate",
+    "questions": 70,
+    "scored": 60,
+    "unscored": 10,
+    "durationMin": 120,
+    "passingScore": 720,
+    "feeUsd": 125,
+    "questionTypes": [
+      "single",
+      "multiple"
+    ],
+    "pageUrl": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
+    "guideUrl": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+    "checkedAt": "2026-11-20",
+    "suggestedAfter": [
+      "ai-practitioner"
+    ],
+    "weightSource": "official",
+    "domains": [
+      {
+        "number": 1,
+        "name": "Agents and Workflows",
+        "weight": 17
+      },
+      {
+        "number": 2,
+        "name": "Applications and Integration",
+        "weight": 20
+      },
+      {
+        "number": 3,
+        "name": "Claude Code",
+        "weight": 8
+      },
+      {
+        "number": 4,
+        "name": "Eval, Testing, and Debugging",
+        "weight": 10
+      },
+      {
+        "number": 5,
+        "name": "Model Selection and Optimization",
+        "weight": 12
+      },
+      {
+        "number": 6,
+        "name": "Prompt and Context Engineering",
+        "weight": 15
+      },
+      {
+        "number": 7,
+        "name": "Security and Safety",
+        "weight": 8
+      },
+      {
+        "number": 8,
+        "name": "Tools and MCP",
+        "weight": 10
+      }
+    ]
+  }
+]

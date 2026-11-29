@@ -1,0 +1,56 @@
+checkedAt: 2026-11-29
+resources:
+  - title: Microsoft Sandbox - English
+    url: https://mscertdemo.starttest.com/
+    kind: official-practice
+    by: Microsoft
+    cost: free
+    note: Demo of the exam interface so you can try the question types before booking; linked from certification pages.
+  - title: Practice Assessments for Microsoft Certifications
+    url: https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: Lists the free practice assessments by exam; new ones appear within about 60 days after an exam releases.
+  - title: Exam Readiness Zone | Microsoft Learn
+    url: https://learn.microsoft.com/en-us/shows/exam-readiness-zone
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: Free exam prep videos led by Microsoft Certified Trainers, split by exam topic; not every exam has one.
+  - title: Prepare for an exam | Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/certifications/prepare-exam
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: Microsoft's overview of ways to prepare, including study guides, practice assessments and instructor-led training.
+  - title: Exam duration and exam experience | Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: Explains how exam time is counted and what the proctored exam experience includes.
+  - title: Exam and Applied Skills assessment lab retake policies | Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/support/retake-policy
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Retake rules: a second attempt is allowed 24 hours after the first, with longer waits for later attempts."
+  - title: Exam scoring and score reports | Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: Explains scaled scoring and the score report you receive after the exam.
+  - title: Microsoft Certification Renewal | Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: Associate, expert and specialty certifications renew free each year via an unproctored online assessment; Fundamentals do not expire.
+  - title: Microsoft Certification Hub
+    url: https://msfthub.com/
+    kind: list
+    by: mscerts/hub (community)
+    cost: free
+    note: Community-run list of Microsoft exams, vouchers and news with Discord and Reddit links; source in the mscerts/hub GitHub repository.

@@ -1,0 +1,33 @@
+slug: fabric-analytics-engineer-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam DP-600: Implementing Analytics Solutions Using Microsoft Fabric"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5b83722b4aeedcfd8cc840bcccaab8c86094e472bbbffcd3925910ebe828f949
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course DP-600T00-A: Implement analytics solutions using Microsoft Fabric"
+    url: https://learn.microsoft.com/en-us/training/courses/dp-600t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-07-06.
+  - title: "Preparing for Exam DP-600: Implement and manage semantic models (3 of 3)"
+    url: https://www.youtube.com/watch?v=BUkGKLJlj3I
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: Part of a three-part Microsoft Learn exam prep series, linked from the certification page.
+  - title: Microsoft Fabric interactive exercises | mslearn-fabric
+    url: https://microsoftlearning.github.io/mslearn-fabric/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted Microsoft exercises covering Fabric data engineering, warehousing, real-time and BI; a Fabric capacity or trial is needed.
+  - title: DP-600 Study Notes | Fabric Analytics Engineer Associate — Exam Prep
+    url: https://marcogrimaldi29.com/dp-600-study-notes/
+    kind: notes
+    by: Marco Grimaldi
+    cost: free
+    note: Study notes aligned to the October 19, 2026 skills outline; repository last pushed 2026-11-16.

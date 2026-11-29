@@ -1,0 +1,45 @@
+slug: azure-administrator-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AZ-104: Microsoft Azure Administrator"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-43cb319ee6436b163afb130cedc008b5af26d82c4921b4bab5b265d83bc33907
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AZ-104T00-A: Microsoft Azure Administrator"
+    url: https://learn.microsoft.com/en-us/training/courses/az-104t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2024-06-18.
+  - title: Online Hosted Instructions | AZ-104-MicrosoftAzureAdministrator
+    url: https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: "Prepare for Microsoft Certification Exam AZ-104: Microsoft Azure Administrator"
+    url: https://www.youtube.com/watch?v=w_G1Rufop-s
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: Live-streamed exam prep session by Microsoft Learn, 49 minutes, linked from the certification page.
+  - title: Microsoft Azure Administrator Full Course 2026 | Complete AZ-104 Exam Prep | Simplilearn
+    url: https://www.youtube.com/watch?v=cdchA6cZz4E
+    kind: video
+    by: Simplilearn
+    cost: free
+    note: 8.5-hour recorded live stream published 2026-09-03.
+  - title: "AZ-104: Azure Administrator | Azure Cert Prep"
+    url: https://azurecertprep.github.io/docs/az-104/overview
+    kind: community
+    by: Azure Cert Prep (community)
+    cost: free
+    note: Hands-on Azure challenges mapped to the AZ-104 study guide as of May 2026; not affiliated with Microsoft.
+  - title: AZ-104 Microsoft Azure Administrator Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/az-104-microsoft-azure-administrator-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AZ-104 from Tutorials Dojo; the course page lists its practice exams.

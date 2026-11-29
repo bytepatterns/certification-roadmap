@@ -1,0 +1,57 @@
+slug: claude-certified-architect-foundations
+checkedAt: 2026-11-29
+resources:
+  - title: Claude Certified Architect – Foundations Certification
+    url: https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: paid
+    note: "Official registration page for CCAR-F; exams are open to people at Claude Partner Network organizations."
+  - title: Claude Certified Architect – Foundations Exam Guide
+    url: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf
+    kind: official-info
+    by: Anthropic
+    cost: free
+    note: "PDF exam guide with domains, task statements and sample questions; the FAQ calls it the authoritative source for exam scope."
+  - title: Claude Certified Architect - Foundations Prep Courses
+    url: https://anthropic-partners.skilljar.com/page/claude-certified-architect-foundations-prep-courses
+    kind: official-learning
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Lists six free courses, including Building with the Claude API, Claude Code in Action and Introduction to Model Context Protocol."
+  - title: Building with the Claude API
+    url: https://anthropic.skilljar.com/claude-with-the-anthropic-api
+    kind: official-learning
+    by: Anthropic Academy
+    cost: free
+    note: "Anthropic Academy course on working with Claude models through the API; listed as a prep course for this exam."
+  - title: Claude Code in Action
+    url: https://anthropic.skilljar.com/claude-code-in-action
+    kind: official-learning
+    by: Anthropic Academy
+    cost: free
+    note: "Anthropic Academy course on using and configuring Claude Code; listed as a prep course for this exam."
+  - title: Introduction to Model Context Protocol
+    url: https://anthropic.skilljar.com/introduction-to-model-context-protocol
+    kind: official-learning
+    by: Anthropic Academy
+    cost: free
+    note: "Anthropic Academy course on building MCP servers and clients in Python; listed as a prep course for this exam."
+  - title: paullarionov/claude-certified-architect
+    url: https://github.com/paullarionov/claude-certified-architect
+    kind: notes
+    by: paullarionov (community)
+    cost: free
+    note: "Study guide in 15 languages, Markdown and PDF; 5,486 stars, last pushed 2026-10-02."
+  - title: daronyondem/claude-architect-exam-guide
+    url: https://github.com/daronyondem/claude-architect-exam-guide
+    kind: notes
+    by: daronyondem (community)
+    cost: free
+    note: "Community study guide aimed at developers new to LLMs; 1,146 stars, last pushed 2026-11-19."
+  - title: OlivierAlter/Claude-Certified-Architect-Foundations-Certification-Exam
+    url: https://github.com/OlivierAlter/Claude-Certified-Architect-Foundations-Certification-Exam
+    kind: practice-exams
+    by: Olivier Legris (community)
+    cost: free
+    note: "77 scenario questions with explanations, written from the public exam guide; 247 stars, last pushed 2026-03-15."

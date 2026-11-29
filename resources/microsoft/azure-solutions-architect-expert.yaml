@@ -1,0 +1,39 @@
+slug: azure-solutions-architect-expert
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam AZ-305: Designing Microsoft Azure Infrastructure Solutions"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-45b05816a546e99ea5872f433ac74e8fe88c3614934fe90ab2dad0c10bcb313c
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course AZ-305T00-A: Design Microsoft Azure Infrastructure Solutions"
+    url: https://learn.microsoft.com/en-us/training/courses/az-305t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2025-08-12.
+  - title: Online Hosted Instructions | AZ-305-DesigningMicrosoftAzureInfrastructureSolutions
+    url: https://microsoftlearning.github.io/AZ-305-DesigningMicrosoftAzureInfrastructureSolutions/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted hands-on lab instructions published by Microsoft; an Azure or Microsoft 365 subscription is needed for the exercises.
+  - title: AZ-305 Study Notes | Azure Solutions Architect Expert — Exam Prep
+    url: https://marcogrimaldi29.com/az-305-study-notes/
+    kind: notes
+    by: Marco Grimaldi
+    cost: free
+    note: Study notes by domain with decision diagrams and SKU tables, aligned to the April 17, 2026 skills outline; repository pushed 2026-11-12.
+  - title: "AZ-305: Azure Solutions Architect | Azure Cert Prep"
+    url: https://azurecertprep.github.io/docs/az-305/overview
+    kind: community
+    by: Azure Cert Prep (community)
+    cost: free
+    note: Hands-on Azure challenges mapped to the AZ-305 study guide as of May 2026; not affiliated with Microsoft.
+  - title: AZ-305 Designing Microsoft Azure Infrastructure Solutions Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/az-305-designing-microsoft-azure-infrastructure-solutions-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for AZ-305 from Tutorials Dojo; the course page lists its practice exams.

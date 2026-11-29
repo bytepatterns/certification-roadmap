@@ -1,0 +1,39 @@
+slug: fabric-data-engineer-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam DP-700: Microsoft Certified: Fabric Data Engineer Associate"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b2a43e2d791e9170d795887b92b8b677423652c07d79f710ec00ded962f01232
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course DP-700T00-A: Implement data engineering solutions using Microsoft Fabric"
+    url: https://learn.microsoft.com/en-us/training/courses/dp-700t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-06-17.
+  - title: Preparing for DP-700 - Implement and manage an analytics solution (Part 1 of 3)
+    url: https://www.youtube.com/watch?v=X8ChDW58wzI
+    kind: video
+    by: Microsoft Learn
+    cost: free
+    note: First video of a three-part Microsoft Learn exam prep series, linked from the certification page.
+  - title: Microsoft Fabric interactive exercises | mslearn-fabric
+    url: https://microsoftlearning.github.io/mslearn-fabric/
+    kind: official-learning
+    by: Microsoft Learning (GitHub)
+    cost: free
+    note: Hosted Microsoft exercises covering Fabric data engineering, warehousing, real-time and BI; a Fabric capacity or trial is needed.
+  - title: DP-700 Exam Full Course | Microsoft Fabric Data Engineer Associate
+    url: https://www.youtube.com/watch?v=jTDSP7KBavI
+    kind: video
+    by: Aleksi Partanen - Master Microsoft Fabric
+    cost: free
+    note: 11-hour course published 2025-08-04.
+  - title: "GitHub - kengio/dp-700-study-guide: Open-source community study guide for Microsoft DP-700"
+    url: https://github.com/kengio/dp-700-study-guide
+    kind: notes
+    by: kengio (GitHub)
+    cost: free
+    note: MIT-licensed study guide aligned to the July 21, 2026 skills outline; repository last pushed 2026-08-01.

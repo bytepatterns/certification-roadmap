@@ -1,0 +1,39 @@
+slug: claude-certified-architect-professional
+checkedAt: 2026-11-29
+resources:
+  - title: Claude Certified Architect – Professional Certification
+    url: https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification
+    kind: official-info
+    by: Anthropic Partner Academy
+    cost: paid
+    note: "Official registration page for CCAR-P; exams are open to people at Claude Partner Network organizations."
+  - title: Claude Certified Architect – Professional Exam Guide (updated Dec 7)
+    url: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf
+    kind: official-info
+    by: Anthropic
+    cost: free
+    note: "PDF exam guide with the seven domains and task statements; the FAQ says exam guides include sample questions."
+  - title: Claude Certified Architect - Professional Prep Course
+    url: https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional
+    kind: official-learning
+    by: Anthropic Partner Academy
+    cost: free
+    note: "Partner Academy learning path of five courses on designing, integrating and governing Claude systems."
+  - title: sarveshtalele/claude-architect-exam-guide
+    url: https://github.com/sarveshtalele/claude-architect-exam-guide
+    kind: notes
+    by: Sarvesh Talele (community)
+    cost: free
+    note: "Separate study guides for CCAR-F and CCAR-P; 200 stars, last pushed 2026-09-12."
+  - title: utkarsh1agarwal/claude-architect-exam-guide
+    url: https://github.com/utkarsh1agarwal/claude-architect-exam-guide
+    kind: practice-exams
+    by: Utkarsh Agarwal (community)
+    cost: free
+    note: "Study guide and 570 original mock questions for CCAR-F and CCAR-P; 51 stars, last pushed 2026-11-27."
+  - title: EnkrateiaLucca/claude-architect-pro-cert
+    url: https://github.com/EnkrateiaLucca/claude-architect-pro-cert
+    kind: notes
+    by: EnkrateiaLucca (community)
+    cost: free
+    note: "Slides, lessons and 60 practice questions from an O'Reilly live training on CCAR-P; 9 stars, last pushed 2026-10-13."

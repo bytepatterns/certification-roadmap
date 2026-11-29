@@ -1,0 +1,33 @@
+slug: cloud-and-ai-security-engineer-associate
+checkedAt: 2026-11-29
+resources:
+  - title: "Practice Assessment for Exam SC-500: Cloud and AI Security Engineer Associate"
+    url: https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-77dbd5d7b030c1505c848d12ce0ce0c91b06d281869ca5bd882afb03bdf472ba
+    kind: official-practice
+    by: Microsoft Learn
+    cost: free
+    note: Free practice assessment on AI Skills Navigator (Microsoft sign-in required); the score report gives answers, rationales and doc links.
+  - title: "Course SC-500T00-A: Implement end‑to‑end security controls for cloud and AI workloads"
+    url: https://learn.microsoft.com/en-us/training/courses/sc-500t00/
+    kind: official-learning
+    by: Microsoft Learn
+    cost: free
+    note: Official course page for the exam with its self-paced learning paths; the Learn catalog lists it as last modified 2026-07-30.
+  - title: SC-500 Cloud and AI Security Engineer Associate Study Guide
+    url: https://tutorialsdojo.com/sc-500-cloud-and-ai-security-engineer-associate-study-guide/
+    kind: notes
+    by: Tutorials Dojo
+    cost: free
+    note: Free written study guide covering the exam domains; page last modified 2026-09-11.
+  - title: "SC-500: Cloud and AI Security Engineer | Azure Cert Prep"
+    url: https://azurecertprep.github.io/docs/sc-500/overview
+    kind: community
+    by: Azure Cert Prep (community)
+    cost: free
+    note: Hands-on Azure challenges mapped to the SC-500 study guide; not affiliated with Microsoft.
+  - title: SC-500 Cloud and AI Security Engineer Associate Practice Exams
+    url: https://portal.tutorialsdojo.com/courses/sc-500-cloud-and-ai-security-engineer-associate-practice-exams/
+    kind: practice-exams
+    by: Tutorials Dojo
+    cost: paid
+    note: Paid practice exam set for SC-500 from Tutorials Dojo; the course page lists its practice exams.

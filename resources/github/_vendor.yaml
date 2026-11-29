@@ -1,0 +1,32 @@
+checkedAt: 2026-11-29
+resources:
+  - title: GitHub Sandbox - English
+    url: https://GHCertDemo.starttest.com/
+    kind: official-info
+    by: GitHub / Microsoft
+    cost: free
+    note: "Exam sandbox linked from the certification pages; lets you try the question types and the exam interface."
+  - title: Exam duration and exam experience
+    url: https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Explains how exam time, question types and the proctored exam experience work for Microsoft-delivered exams."
+  - title: Exam and Applied Skills assessment lab retake policies
+    url: https://learn.microsoft.com/en-us/credentials/support/retake-policy
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Retake rules: waiting times between attempts after a failed exam."
+  - title: Exam scoring and score reports
+    url: https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "Explains scaled scoring and the score report; a score of 700 or greater is required to pass."
+  - title: Schedule through Pearson Vue
+    url: https://learn.microsoft.com/en-us/credentials/certifications/schedule-through-pearson-vue
+    kind: official-info
+    by: Microsoft Learn
+    cost: free
+    note: "How to register and schedule a GitHub certification exam through Pearson VUE, online or at a test center."
