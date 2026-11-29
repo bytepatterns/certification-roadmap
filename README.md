@@ -52,7 +52,7 @@ A suggested order by the maintainers of this list, not the vendors'. Diagrams an
 | [Microsoft Certified: Azure Solutions Architect Expert](exams/microsoft/azure-solutions-architect-expert.md) | AZ-305 | not published | 100 min | 700 of 1000 | 165 | 2026-10-24 | curated |
 | [Microsoft Certified: Cloud and AI Security Engineer Associate](exams/microsoft/cloud-and-ai-security-engineer-associate.md) | SC-500 | not published | 120 min | 700 of 1000 | 165 | 2026-10-31 | curated |
 | [Microsoft Certified: Cybersecurity Architect Expert](exams/microsoft/cybersecurity-architect-expert.md) | SC-100 | not published | 100 min | 700 of 1000 | 165 | 2026-10-25 | curated |
-| [Microsoft Certified: DevOps Engineer Expert](exams/microsoft/azure-devops-engineer-expert.md) | AZ-400 | not published | 100 min | 700 of 1000 | 165 | 2026-10-25 | curated |
+| [Microsoft Certified: DevOps Engineer Expert](exams/microsoft/azure-devops-engineer-expert.md) (retiring) | AZ-400 | not published | 100 min | 700 of 1000 | 165 | 2026-11-29 | curated |
 | [Microsoft Certified: Fabric Analytics Engineer Associate](exams/microsoft/fabric-analytics-engineer-associate.md) | DP-600 | not published | 100 min | 700 of 1000 | 165 | 2026-11-27 | curated |
 | [Microsoft Certified: Fabric Data Engineer Associate](exams/microsoft/fabric-data-engineer-associate.md) | DP-700 | not published | 100 min | 700 of 1000 | 165 | 2026-10-28 | curated |
 | [Microsoft Certified: Identity and Access Administrator Associate](exams/microsoft/identity-and-access-administrator-associate.md) | SC-300 | not published | 100 min | 700 of 1000 | 165 | 2026-10-25 | curated |
@@ -66,16 +66,16 @@ A suggested order by the maintainers of this list, not the vendors'. Diagrams an
 
 | Certification | Exam code | Questions | Duration | Passing score | Fee (USD) | Checked | Resources |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Google Cloud Certified Associate Cloud Engineer](exams/google/associate-cloud-engineer.md) | not published | —¹ | 120 min | not published | 125 | 2026-10-18 | community list |
-| [Google Cloud Certified Associate Data Practitioner](exams/google/associate-data-practitioner.md) | not published | —¹ | 120 min | not published | 125 | 2026-11-11 | community list |
-| [Google Cloud Certified Generative AI Leader](exams/google/generative-ai-leader.md) | not published | —¹ | 90 min | not published | 99 | 2026-10-18 | community list |
-| [Google Cloud Certified Professional Cloud Architect](exams/google/professional-cloud-architect.md) | not published | —¹ | 120 min | not published | 200 | 2026-10-18 | community list |
-| [Google Cloud Certified Professional Cloud DevOps Engineer](exams/google/professional-cloud-devops-engineer.md) | not published | —¹ | 120 min | not published | 200 | 2026-11-08 | community list |
-| [Google Cloud Certified Professional Cloud Developer](exams/google/professional-cloud-developer.md) | not published | —¹ | 120 min | not published | 200 | 2026-11-16 | community list |
-| [Google Cloud Certified Professional Cloud Network Engineer](exams/google/professional-cloud-network-engineer.md) | not published | —¹ | 120 min | not published | 200 | 2026-11-13 | community list |
-| [Google Cloud Certified Professional Cloud Security Engineer](exams/google/professional-cloud-security-engineer.md) | not published | —¹ | 120 min | not published | 200 | 2026-10-25 | community list |
-| [Google Cloud Certified Professional Data Engineer](exams/google/professional-data-engineer.md) | not published | —¹ | 120 min | not published | 200 | 2026-10-24 | community list |
-| [Google Cloud Certified Professional Machine Learning Engineer](exams/google/professional-machine-learning-engineer.md) | not published | —¹ | 120 min | not published | 200 | 2026-10-31 | community list |
+| [Google Cloud Certified Associate Cloud Engineer](exams/google/associate-cloud-engineer.md) | not published | 50 to 60 | 120 min | not published | 125 | 2026-10-18 | community list |
+| [Google Cloud Certified Associate Data Practitioner](exams/google/associate-data-practitioner.md) | not published | 50 to 60 | 120 min | not published | 125 | 2026-11-11 | community list |
+| [Google Cloud Certified Generative AI Leader](exams/google/generative-ai-leader.md) | not published | 50 to 60 | 90 min | not published | 99 | 2026-10-18 | community list |
+| [Google Cloud Certified Professional Cloud Architect](exams/google/professional-cloud-architect.md) | not published | 50 to 60 | 120 min | not published | 200 | 2026-10-18 | community list |
+| [Google Cloud Certified Professional Cloud DevOps Engineer](exams/google/professional-cloud-devops-engineer.md) | not published | 50 to 60 | 120 min | not published | 200 | 2026-11-08 | community list |
+| [Google Cloud Certified Professional Cloud Developer](exams/google/professional-cloud-developer.md) | not published | 50 to 60 | 120 min | not published | 200 | 2026-11-16 | community list |
+| [Google Cloud Certified Professional Cloud Network Engineer](exams/google/professional-cloud-network-engineer.md) | not published | 50 to 60 | 120 min | not published | 200 | 2026-11-13 | community list |
+| [Google Cloud Certified Professional Cloud Security Engineer](exams/google/professional-cloud-security-engineer.md) | not published | 50 to 60 | 120 min | not published | 200 | 2026-10-25 | community list |
+| [Google Cloud Certified Professional Data Engineer](exams/google/professional-data-engineer.md) | not published | 40 to 50 | 120 min | not published | 200 | 2026-10-24 | community list |
+| [Google Cloud Certified Professional Machine Learning Engineer](exams/google/professional-machine-learning-engineer.md) | not published | 50 to 60 | 120 min | not published | 200 | 2026-10-31 | community list |
 
 ### Databricks
 
@@ -100,8 +100,8 @@ A suggested order by the maintainers of this list, not the vendors'. Diagrams an
 
 | Certification | Exam code | Questions | Duration | Passing score | Fee (USD) | Checked | Resources |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Kubernetes and Cloud Native Associate](exams/cncf/kubernetes-cloud-native-associate.md) | KCNA | —¹ | 90 min | 75% | 250 | 2026-10-18 | community list |
-| [Kubernetes and Cloud Native Security Associate](exams/cncf/kubernetes-cloud-native-security-associate.md) | KCSA | —¹ | 90 min | 75% | 250 | 2026-11-08 | community list |
+| [Kubernetes and Cloud Native Associate](exams/cncf/kubernetes-cloud-native-associate.md) | KCNA | 60 | 90 min | 75% | 250 | 2026-10-18 | community list |
+| [Kubernetes and Cloud Native Security Associate](exams/cncf/kubernetes-cloud-native-security-associate.md) | KCSA | 60 | 90 min | 75% | 250 | 2026-11-08 | community list |
 
 ### GitHub
 
@@ -118,7 +118,7 @@ A suggested order by the maintainers of this list, not the vendors'. Diagrams an
 
 | Certification | Exam code | Questions | Duration | Passing score | Fee (USD) | Checked | Resources |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Certified Architect – Foundations](exams/anthropic/claude-certified-architect-foundations.md) | CCAR-F | —¹ | 120 min | 720 of 1000 | 125 | 2026-11-20 | curated |
+| [Claude Certified Architect – Foundations](exams/anthropic/claude-certified-architect-foundations.md) | CCAR-F | 60 | 120 min | 720 of 1000 | 125 | 2026-11-20 | curated |
 | [Claude Certified Architect – Professional](exams/anthropic/claude-certified-architect-professional.md) | CCAR-P | 70 (60 scored, 10 unscored) | 120 min | 720 of 1000 | 175 | 2026-11-20 | curated |
 | [Claude Certified Developer – Foundations](exams/anthropic/claude-certified-developer-foundations.md) | CCDV-F | 70 (60 scored, 10 unscored) | 120 min | 720 of 1000 | 125 | 2026-11-20 | curated |
 

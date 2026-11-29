@@ -1,17 +1,18 @@
 # Microsoft Certified: DevOps Engineer Expert
 
-Facts checked against the official pages on 2026-10-25. Fees and passing scores change; confirm on the official pages before you book.
+Facts checked against the official pages on 2026-11-29. Fees and passing scores change; confirm on the official pages before you book.
 
 | Fact | Value |
 | --- | --- |
 | Exam code | AZ-400 |
+| Exam status | Retiring, last day 2027-01-31 |
 | Level | Professional |
 | Questions | not published |
 | Duration | 100 minutes |
 | Passing score | 700 (scaled score, 100 to 1000) |
 | Fee (USD) | 165 |
 | Question types | Multiple choice and multiple response |
-| Checked | 2026-10-25 |
+| Checked | 2026-11-29 |
 
 "not published": the official pages do not state this fact.
 

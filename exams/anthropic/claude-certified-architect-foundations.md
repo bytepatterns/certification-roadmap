@@ -6,14 +6,12 @@ Facts checked against the official pages on 2026-11-20. Fees and passing scores 
 | --- | --- |
 | Exam code | CCAR-F |
 | Level | Associate |
-| Questions | — (not in this list yet) |
+| Questions | 60 |
 | Duration | 120 minutes |
 | Passing score | 720 (scaled score, 100 to 1000) |
 | Fee (USD) | 125 |
 | Question types | Multiple choice and multiple response |
 | Checked | 2026-11-20 |
-
-"not in this list yet": the vendor publishes this fact, but it has not been added here.
 
 ## Official pages
 

@@ -6,7 +6,7 @@ Facts checked against the official pages on 2026-11-16. Fees and passing scores 
 | --- | --- |
 | Exam code | not published |
 | Level | Professional |
-| Questions | — (not in this list yet) |
+| Questions | 50 to 60 |
 | Duration | 120 minutes |
 | Passing score | not published |
 | Fee (USD) | 200 |
@@ -14,8 +14,6 @@ Facts checked against the official pages on 2026-11-16. Fees and passing scores 
 | Checked | 2026-11-16 |
 
 "not published": the official pages do not state this fact.
-
-"not in this list yet": the vendor publishes this fact, but it has not been added here.
 
 ## Official pages
 

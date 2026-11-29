@@ -6,14 +6,12 @@ Facts checked against the official pages on 2026-10-18. Fees and passing scores 
 | --- | --- |
 | Exam code | KCNA |
 | Level | Foundational |
-| Questions | — (not in this list yet) |
+| Questions | 60 |
 | Duration | 90 minutes |
 | Passing score | 75% correct |
 | Fee (USD) | 250 |
 | Question types | Multiple choice and multiple response |
 | Checked | 2026-10-18 |
-
-"not in this list yet": the vendor publishes this fact, but it has not been added here.
 
 ## Official pages
 

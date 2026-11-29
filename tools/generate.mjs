@@ -265,14 +265,24 @@ function fee(v) {
 
 function questionCount(exam) {
   if (isInt(exam.scored) && isInt(exam.unscored)) return exam.scored + exam.unscored;
+  if (isInt(exam.questionsTotal)) return exam.questionsTotal;
   return null;
 }
 
-/** Questions as one short cell: "65 (50 scored, 15 unscored)", "45 scored", or null. */
+/** The vendor's published range `[min, max]`, or null. */
+function questionsRange(exam) {
+  const r = exam.questionsRange;
+  return Array.isArray(r) && r.length === 2 && isInt(r[0]) && isInt(r[1]) ? r : null;
+}
+
+/** Questions as one short cell: "65 (50 scored, 15 unscored)", "60", "50 to 60", "45 scored", or null. */
 function questionsText(exam) {
   if (isInt(exam.scored) && isInt(exam.unscored)) {
     return `${exam.scored + exam.unscored} (${exam.scored} scored, ${exam.unscored} unscored)`;
   }
+  if (isInt(exam.questionsTotal)) return String(exam.questionsTotal);
+  const range = questionsRange(exam);
+  if (range) return `${range[0]} to ${range[1]}`;
   if (isInt(exam.scored)) return `${exam.scored} scored`;
   return null;
 }
@@ -706,6 +716,7 @@ function entry(c) {
   put("status", e.status, isStr(e.status));
   put("level", c.cert.level, isStr(c.cert.level));
   put("questions", questionCount(e), questionCount(e) !== null);
+  put("questionsRange", questionsRange(e), questionsRange(e) !== null);
   put("scored", e.scored, isInt(e.scored));
   put("unscored", e.unscored, isInt(e.unscored));
   put("durationMin", e.durationMin, isInt(e.durationMin));

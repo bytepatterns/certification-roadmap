@@ -1090,7 +1090,7 @@
     "name": "Microsoft Certified: DevOps Engineer Expert",
     "vendor": "microsoft",
     "code": "AZ-400",
-    "status": "active",
+    "status": "retiring",
     "level": "professional",
     "durationMin": 100,
     "passingScore": 700,
@@ -1099,12 +1099,13 @@
       "single",
       "multiple"
     ],
+    "lastDay": "2027-01-31",
     "notPublished": [
       "questions"
     ],
     "pageUrl": "https://learn.microsoft.com/credentials/certifications/devops-engineer/",
     "guideUrl": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-400",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-11-29",
     "suggestedAfter": [
       "azure-administrator-associate"
     ],
@@ -1501,6 +1502,10 @@
     "vendor": "google",
     "status": "active",
     "level": "associate",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 125,
     "questionTypes": [
@@ -1510,9 +1515,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/cloud-engineer",
     "guideUrl": "https://services.google.com/fh/files/misc/associate_cloud_engineer_exam_guide_english.pdf",
@@ -1547,6 +1549,10 @@
     "vendor": "google",
     "status": "active",
     "level": "associate",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 125,
     "questionTypes": [
@@ -1555,9 +1561,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/data-practitioner",
     "guideUrl": "https://services.google.com/fh/files/misc/v1.0_associate_data_practitioner_exam_guide_english.pdf",
@@ -1592,6 +1595,10 @@
     "vendor": "google",
     "status": "active",
     "level": "foundational",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 90,
     "feeUsd": 99,
     "questionTypes": [
@@ -1600,9 +1607,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/generative-ai-leader",
     "guideUrl": "https://services.google.com/fh/files/misc/generative_ai_leader_exam_guide_english.pdf",
@@ -1637,6 +1641,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1646,9 +1654,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/cloud-architect",
     "guideUrl": "https://services.google.com/fh/files/misc/professional_cloud_architect_exam_guide_english.pdf",
@@ -1696,6 +1701,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1705,9 +1714,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/cloud-devops-engineer",
     "guideUrl": "https://services.google.com/fh/files/misc/112326_professional_cloud_devops_engineer_exam_guide_english.pdf",
@@ -1750,6 +1756,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1758,9 +1768,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/cloud-developer",
     "guideUrl": "https://services.google.com/fh/files/misc/professional_cloud_developer_exam_guide_english.pdf",
@@ -1798,6 +1805,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1806,9 +1817,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/cloud-network-engineer",
     "guideUrl": "https://services.google.com/fh/files/misc/042426_professional_cloud_network_engineer_exam_guide_english.pdf",
@@ -1856,6 +1864,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1865,9 +1877,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/cloud-security-engineer",
     "guideUrl": "https://services.google.com/fh/files/misc/professional_cloud_security_engineer_exam_guide_english.pdf",
@@ -1910,6 +1919,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      40,
+      50
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1919,9 +1932,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/data-engineer",
     "guideUrl": "https://services.google.com/fh/files/misc/professional_data_engineer_exam_guide_english.pdf",
@@ -1964,6 +1974,10 @@
     "vendor": "google",
     "status": "active",
     "level": "professional",
+    "questionsRange": [
+      50,
+      60
+    ],
     "durationMin": 120,
     "feeUsd": 200,
     "questionTypes": [
@@ -1973,9 +1987,6 @@
     "notPublished": [
       "code",
       "passingScore"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://cloud.google.com/learn/certification/machine-learning-engineer",
     "guideUrl": "https://services.google.com/fh/files/misc/professional_machine_learning_engineer_exam_guide_english_new.pdf",
@@ -2556,15 +2567,13 @@
     "code": "KCNA",
     "status": "active",
     "level": "foundational",
+    "questions": 60,
     "durationMin": 90,
     "passingPercent": 75,
     "feeUsd": 250,
     "questionTypes": [
       "single",
       "multiple"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
     "guideUrl": "https://github.com/cncf/curriculum/blob/master/KCNA_Curriculum.pdf",
@@ -2600,14 +2609,12 @@
     "code": "KCSA",
     "status": "active",
     "level": "associate",
+    "questions": 60,
     "durationMin": 90,
     "passingPercent": 75,
     "feeUsd": 250,
     "questionTypes": [
       "single"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
     "guideUrl": "https://github.com/cncf/curriculum/blob/master/KCSA%20Curriculum.pdf",
@@ -2990,15 +2997,13 @@
     "code": "CCAR-F",
     "status": "active",
     "level": "associate",
+    "questions": 60,
     "durationMin": 120,
     "passingScore": 720,
     "feeUsd": 125,
     "questionTypes": [
       "single",
       "multiple"
-    ],
-    "notInListYet": [
-      "questions"
     ],
     "pageUrl": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
     "guideUrl": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf",
