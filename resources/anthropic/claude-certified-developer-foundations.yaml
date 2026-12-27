@@ -1,5 +1,5 @@
 slug: claude-certified-developer-foundations
-checkedAt: 2026-11-29
+checkedAt: 2026-12-27
 resources:
   - title: Claude Certified Developer – Foundations Certification
     url: https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification
@@ -37,3 +37,9 @@ resources:
     by: EnkrateiaLucca (community)
     cost: free
     note: "Slides, cheat sheet and 13 original practice questions from an O'Reilly live training; 5 stars, last pushed 2026-11-28."
+  - title: Claude Certified Developer Foundations practice exam
+    url: https://szymonpaluch.com/claude-certified-developer-practice-exam
+    kind: practice-exams
+    by: Szymon Paluch
+    cost: free
+    note: "Study mode lets you check each answer and read its explanation without signing in."
